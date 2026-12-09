@@ -1,0 +1,40 @@
+{"image": "images/validation/ADE_val_00000470.jpg", "text": "[\n\t{\"category\": \"sink\", \"bbox_2d\": [152, 232, 265, 289]}\n]"}
+{"image": "images/validation/ADE_val_00001044.jpg", "text": "[\n\t{\"category\": \"window\", \"bbox_2d\": [0, 0, 504, 756]}\n]"}
+{"image": "images/validation/ADE_val_00001348.jpg", "text": "[\n\t{\"category\": \"flower\", \"bbox_2d\": [0, 114, 252, 252]}\n]"}
+{"image": "images/validation/ADE_val_00001737.jpg", "text": "[\n\t{\"category\": \"person\", \"bbox_2d\": [323, 233, 341, 271]}\n]"}
+{"image": "images/validation/ADE_val_00001564.jpg", "text": "[\n\t{\"category\": \"stool\", \"bbox_2d\": [67, 144, 103, 208]}\n]"}
+{"image": "images/validation/ADE_val_00001318.jpg", "text": "[\n\t{\"category\": \"chair\", \"bbox_2d\": [92, 216, 133, 320]}\n]"}
+{"image": "images/validation/ADE_val_00001216.jpg", "text": "[\n\t{\"category\": \"bench\", \"bbox_2d\": [180, 269, 371, 301]}\n]"}
+{"image": "images/validation/ADE_val_00000191.jpg", "text": "[\n\t{\"category\": \"box\", \"bbox_2d\": [184, 15, 210, 39]}\n]"}
+{"image": "images/validation/ADE_val_00000274.jpg", "text": "[\n\t{\"category\": \"chair\", \"bbox_2d\": [32, 123, 627, 486]}\n]"}
+{"image": "images/validation/ADE_val_00000970.jpg", "text": "[\n\t{\"category\": \"television\", \"bbox_2d\": [482, 253, 562, 327]}\n]"}
+{"image": "images/validation/ADE_val_00001147.jpg", "text": "[\n\t{\"category\": \"lamp\", \"bbox_2d\": [125, 61, 404, 378]}\n]"}
+{"image": "images/validation/ADE_val_00000305.jpg", "text": "[\n\t{\"category\": \"table\", \"bbox_2d\": [225, 93, 525, 504]}\n]"}
+{"image": "images/validation/ADE_val_00001888.jpg", "text": "[\n\t{\"category\": \"person\", \"bbox_2d\": [167, 97, 272, 259]}\n]"}
+{"image": "images/validation/ADE_val_00000388.jpg", "text": "[\n\t{\"category\": \"person\", \"bbox_2d\": [486, 113, 616, 504]}\n]"}
+{"image": "images/validation/ADE_val_00001321.jpg", "text": "[\n\t{\"category\": \"chair\", \"bbox_2d\": [0, 60, 126, 346]}\n]"}
+{"image": "images/validation/ADE_val_00001847.jpg", "text": "[\n\t{\"category\": \"car\", \"bbox_2d\": [88, 268, 663, 462]}\n]"}
+{"image": "images/validation/ADE_val_00001110.jpg", "text": "[\n\t{\"category\": \"palm tree\", \"bbox_2d\": [171, 50, 226, 130]}\n]"}
+{"image": "images/validation/ADE_val_00001891.jpg", "text": "[\n\t{\"category\": \"car\", \"bbox_2d\": [0, 228, 51, 297]}\n]"}
+{"image": "images/validation/ADE_val_00001327.jpg", "text": "[\n\t{\"category\": \"chandelier\", \"bbox_2d\": [82, 1, 226, 135]}\n]"}
+{"image": "images/validation/ADE_val_00000231.jpg", "text": "[\n\t{\"category\": \"person\", \"bbox_2d\": [78, 30, 392, 308]}\n]"}
+{"image": "images/validation/ADE_val_00001058.jpg", "text": "[\n\t{\"category\": \"display case\", \"bbox_2d\": [0, 128, 252, 252]}\n]"}
+{"image": "images/validation/ADE_val_00001639.jpg", "text": "[\n\t{\"category\": \"bed\", \"bbox_2d\": [267, 276, 559, 504]}\n]"}
+{"image": "images/validation/ADE_val_00001707.jpg", "text": "[\n\t{\"category\": \"window\", \"bbox_2d\": [0, 106, 15, 118]}\n]"}
+{"image": "images/validation/ADE_val_00000912.jpg", "text": "[\n\t{\"category\": \"railing\", \"bbox_2d\": [0, 86, 88, 116]}\n]"}
+{"image": "images/validation/ADE_val_00000631.jpg", "text": "[\n\t{\"category\": \"chair\", \"bbox_2d\": [272, 165, 342, 312]}\n]"}
+{"image": "images/validation/ADE_val_00001716.jpg", "text": "[\n\t{\"category\": \"pool table\", \"bbox_2d\": [0, 351, 317, 504]}\n]"}
+{"image": "images/validation/ADE_val_00000070.jpg", "text": "[\n\t{\"category\": \"person\", \"bbox_2d\": [18, 39, 177, 264]}\n]"}
+{"image": "images/validation/ADE_val_00001807.jpg", "text": "[\n\t{\"category\": \"car\", \"bbox_2d\": [69, 294, 336, 395]}\n]"}
+{"image": "images/validation/ADE_val_00001104.jpg", "text": "[\n\t{\"category\": \"bathtub\", \"bbox_2d\": [11, 143, 120, 186]}\n]"}
+{"image": "images/validation/ADE_val_00000697.jpg", "text": "[\n\t{\"category\": \"sofa\", \"bbox_2d\": [0, 353, 236, 546]}\n]"}
+{"image": "images/validation/ADE_val_00001971.jpg", "text": "[\n\t{\"category\": \"lamp\", \"bbox_2d\": [0, 212, 51, 307]}\n]"}
+{"image": "images/validation/ADE_val_00000092.jpg", "text": "[\n\t{\"category\": \"sink\", \"bbox_2d\": [125, 325, 256, 356]}\n]"}
+{"image": "images/validation/ADE_val_00001880.jpg", "text": "[\n\t{\"category\": \"pool\", \"bbox_2d\": [0, 297, 672, 490]}\n]"}
+{"image": "images/validation/ADE_val_00001820.jpg", "text": "[\n\t{\"category\": \"car\", \"bbox_2d\": [173, 295, 353, 398]}\n]"}
+{"image": "images/validation/ADE_val_00001814.jpg", "text": "[\n\t{\"category\": \"window\", \"bbox_2d\": [360, 131, 388, 262]}\n]"}
+{"image": "images/validation/ADE_val_00001189.jpg", "text": "[\n\t{\"category\": \"railing\", \"bbox_2d\": [301, 256, 644, 476]}\n]"}
+{"image": "images/validation/ADE_val_00000441.jpg", "text": "[\n\t{\"category\": \"person\", \"bbox_2d\": [353, 70, 404, 212]}\n]"}
+{"image": "images/validation/ADE_val_00000671.jpg", "text": "[\n\t{\"category\": \"fence\", \"bbox_2d\": [0, 182, 504, 316]}\n]"}
+{"image": "images/validation/ADE_val_00001540.jpg", "text": "[\n\t{\"category\": \"person\", \"bbox_2d\": [268, 0, 287, 31]}\n]"}
+{"image": "images/validation/ADE_val_00000166.jpg", "text": "[\n\t{\"category\": \"bed\", \"bbox_2d\": [115, 124, 667, 504]}\n]"}

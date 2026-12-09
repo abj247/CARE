@@ -1,0 +1,28 @@
+{
+ "psg": {
+  "3b": 0.0678582,
+  "7b": 0.116751
+ },
+ "ade": {
+  "3b": 0.100323,
+  "7b": 0.274389
+ },
+ "grefcoco": {
+  "3b": 0.075,
+  "7b": 0.05
+ },
+ "source": {
+  "psg": {
+   "3b": "median of kl_step over steps >= 2 of the 10 step measurement run results/runs/klmeas_psg (scripts/kl_median.py --min_step 2)",
+   "7b": "median of kl_step over steps >= 2 of the 10 step measurement run results/runs/klmeas_psg7 (scripts/kl_median.py --min_step 2)"
+  },
+  "ade": {
+   "3b": "median of kl_step over steps >= 2 of the 10 step measurement run results/runs/klmeas_ade (scripts/kl_median.py --min_step 2)",
+   "7b": "median of kl_step over steps >= 2 of the 10 step measurement run results/runs/klmeas_ade7 (scripts/kl_median.py --min_step 2)"
+  },
+  "grefcoco": {
+   "3b": "rounded value; the exact value was the median of a 20 step measurement run whose log is not part of this release. Measure your own with: python scripts/launch.py kappa --dataset grefcoco --model 3b",
+   "7b": "rounded value; the exact value was the median of a 20 step measurement run whose log is not part of this release. Measure your own with: python scripts/launch.py kappa --dataset grefcoco --model 7b"
+  }
+ }
+}

@@ -1,0 +1,1165 @@
+{
+ "about": "Numbers printed in the paper, keyed by cell id. Values only. Run names, seeds and steps are in configs/paper_runs.json. See results/README.md for the provenance classes.",
+ "provenance_classes": {
+  "recomputed": "every run behind the number is in results/runs; the analysis scripts rebuild it and --check compares",
+  "partly_recomputed": "some of the paper's seeds are in results/runs; per_seed lists the paper's value of each seed",
+  "reference": "the logs are not part of this release; the number is the paper's and is printed as a reference"
+ },
+ "tables": {
+  "table2": {
+   "paper_item": "Table 2, human labels as the strong checker",
+   "metric": "held-out greedy strong score at step 60, mean and sample std over seeds",
+   "cells": {
+    "psg/3b/untrained": {
+     "mean": 0.575,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed",
+     "note": "step 0 evaluation of the cheap-only runs"
+    },
+    "psg/3b/cheap": {
+     "mean": 0.703,
+     "std": 0.004,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/3b/full": {
+     "mean": 0.829,
+     "std": 0.006,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/3b/audited_only": {
+     "mean": 0.761,
+     "std": 0.031,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/3b/substitution": {
+     "mean": 0.706,
+     "std": 0.008,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/3b/ipw": {
+     "mean": 0.799,
+     "std": 0.015,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/3b/care": {
+     "mean": 0.791,
+     "std": 0.003,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/7b/untrained": {
+     "mean": 0.595,
+     "std": null,
+     "n_seeds": 1,
+     "provenance": "reference"
+    },
+    "psg/7b/cheap": {
+     "mean": 0.704,
+     "std": 0.003,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "psg/7b/full": {
+     "mean": 0.852,
+     "std": 0.002,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "psg/7b/audited_only": {
+     "mean": 0.813,
+     "std": 0.02,
+     "n_seeds": 3,
+     "provenance": "partly_recomputed",
+     "per_seed": {
+      "0": 0.831,
+      "1": 0.791,
+      "2": 0.817
+     },
+     "note": "seed 0 is shipped"
+    },
+    "psg/7b/substitution": {
+     "mean": 0.714,
+     "std": 0.012,
+     "n_seeds": 3,
+     "provenance": "reference",
+     "note": "the three shipped runs of this family are other runs than the paper's; they give 0.721"
+    },
+    "psg/7b/ipw": {
+     "mean": 0.827,
+     "std": 0.018,
+     "n_seeds": 3,
+     "provenance": "reference",
+     "note": "the three shipped runs of this family are other runs than the paper's; they give 0.809"
+    },
+    "psg/7b/care": {
+     "mean": 0.844,
+     "std": 0.004,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/3b/untrained": {
+     "mean": 0.296,
+     "std": null,
+     "n_seeds": 1,
+     "provenance": "recomputed",
+     "note": "step 0 evaluation of the seed 0 cheap-only run"
+    },
+    "ade/3b/cheap": {
+     "mean": 0.522,
+     "std": 0.006,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/3b/full": {
+     "mean": 0.631,
+     "std": 0.013,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/3b/audited_only": {
+     "mean": 0.501,
+     "std": 0.041,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/3b/substitution": {
+     "mean": 0.524,
+     "std": 0.003,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/3b/ipw": {
+     "mean": 0.459,
+     "std": 0.064,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/3b/care": {
+     "mean": 0.532,
+     "std": 0.04,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/7b/untrained": {
+     "mean": 0.178,
+     "std": null,
+     "n_seeds": 1,
+     "provenance": "reference"
+    },
+    "ade/7b/cheap": {
+     "mean": 0.523,
+     "std": 0.004,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "ade/7b/full": {
+     "mean": 0.671,
+     "std": 0.004,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "ade/7b/audited_only": {
+     "mean": 0.613,
+     "std": 0.003,
+     "n_seeds": 3,
+     "provenance": "partly_recomputed",
+     "per_seed": {
+      "0": 0.616,
+      "1": 0.611,
+      "2": 0.613
+     },
+     "note": "seed 0 is shipped"
+    },
+    "ade/7b/substitution": {
+     "mean": 0.529,
+     "std": 0.011,
+     "n_seeds": 3,
+     "provenance": "reference",
+     "note": "one shipped run of this family (seed 0) is another run than the paper's; it gives 0.533"
+    },
+    "ade/7b/ipw": {
+     "mean": 0.642,
+     "std": 0.017,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/7b/care": {
+     "mean": 0.645,
+     "std": 0.01,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "grefcoco/3b/untrained": {
+     "mean": 0.34,
+     "std": null,
+     "n_seeds": 1,
+     "provenance": "reference"
+    },
+    "grefcoco/3b/cheap": {
+     "mean": 0.139,
+     "std": 0.009,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/3b/full": {
+     "mean": 0.616,
+     "std": 0.003,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/3b/audited_only": {
+     "mean": 0.499,
+     "std": 0.018,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/3b/substitution": {
+     "mean": 0.204,
+     "std": 0.052,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/3b/ipw": {
+     "mean": 0.508,
+     "std": 0.009,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/3b/care": {
+     "mean": 0.525,
+     "std": 0.026,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/7b/untrained": {
+     "mean": 0.482,
+     "std": null,
+     "n_seeds": 1,
+     "provenance": "reference"
+    },
+    "grefcoco/7b/cheap": {
+     "mean": 0.395,
+     "std": 0.021,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/7b/full": {
+     "mean": 0.633,
+     "std": 0.004,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/7b/audited_only": {
+     "mean": 0.603,
+     "std": 0.004,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/7b/substitution": {
+     "mean": 0.473,
+     "std": 0.102,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/7b/ipw": {
+     "mean": 0.606,
+     "std": 0.007,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/7b/care": {
+     "mean": 0.608,
+     "std": 0.002,
+     "n_seeds": 3,
+     "provenance": "reference"
+    }
+   }
+  },
+  "table3": {
+   "paper_item": "Table 3, 32B judge as the strong checker in training",
+   "metric": "held-out greedy strong score (from labels) at step 60, mean and sample std over seeds",
+   "note": "The rows Untrained model and Cheap checker only of this table are the table2 cells.",
+   "cells": {
+    "psg/3b/full": {
+     "mean": 0.837,
+     "std": 0.012,
+     "n_seeds": 3,
+     "provenance": "reference",
+     "note": "one shipped run of this family (seed 0) is another run than the paper's; it gives 0.844"
+    },
+    "psg/3b/audited_only": {
+     "mean": 0.791,
+     "std": 0.015,
+     "n_seeds": 1,
+     "provenance": "reference",
+     "note": "one seed; the std is the value printed in the paper"
+    },
+    "psg/3b/substitution": {
+     "mean": 0.707,
+     "std": 0.006,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "psg/3b/ipw": {
+     "mean": 0.757,
+     "std": 0.078,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "psg/3b/care": {
+     "mean": 0.79,
+     "std": 0.007,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/7b/full": {
+     "mean": 0.837,
+     "std": 0.007,
+     "n_seeds": 3,
+     "provenance": "partly_recomputed",
+     "per_seed": {
+      "0": 0.832,
+      "1": 0.833,
+      "2": 0.845
+     },
+     "note": "seed 0 is shipped"
+    },
+    "psg/7b/audited_only": {
+     "mean": 0.8,
+     "std": 0.035,
+     "n_seeds": 1,
+     "provenance": "reference",
+     "note": "one seed; the std is the value printed in the paper"
+    },
+    "psg/7b/substitution": {
+     "mean": 0.724,
+     "std": 0.01,
+     "n_seeds": 3,
+     "provenance": "partly_recomputed",
+     "per_seed": {
+      "0": 0.725,
+      "1": 0.733,
+      "2": 0.714
+     },
+     "note": "seed 0 is shipped"
+    },
+    "psg/7b/ipw": {
+     "mean": 0.831,
+     "std": 0.008,
+     "n_seeds": 3,
+     "provenance": "partly_recomputed",
+     "per_seed": {
+      "0": 0.839,
+      "1": 0.824,
+      "2": 0.83
+     },
+     "note": "seed 0 is shipped"
+    },
+    "psg/7b/care": {
+     "mean": 0.833,
+     "std": 0.006,
+     "n_seeds": 3,
+     "provenance": "partly_recomputed",
+     "per_seed": {
+      "0": 0.84,
+      "1": 0.832,
+      "2": 0.828
+     },
+     "note": "seed 0 is shipped"
+    },
+    "ade/3b/full": {
+     "mean": 0.626,
+     "std": 0.011,
+     "n_seeds": 1,
+     "provenance": "reference",
+     "note": "one seed; the std is the value printed in the paper"
+    },
+    "ade/3b/audited_only": {
+     "mean": 0.51,
+     "std": 0.004,
+     "n_seeds": 1,
+     "provenance": "reference",
+     "note": "one seed; the std is the value printed in the paper"
+    },
+    "ade/3b/substitution": {
+     "mean": 0.518,
+     "std": 0.0,
+     "n_seeds": 2,
+     "provenance": "reference"
+    },
+    "ade/3b/ipw": {
+     "mean": 0.413,
+     "std": 0.006,
+     "n_seeds": 1,
+     "provenance": "reference",
+     "note": "one seed; the std is the value printed in the paper"
+    },
+    "ade/3b/care": {
+     "mean": 0.587,
+     "std": 0.005,
+     "n_seeds": 1,
+     "provenance": "reference",
+     "note": "one seed; the std is the value printed in the paper"
+    },
+    "ade/7b/full": {
+     "mean": 0.64,
+     "std": 0.082,
+     "n_seeds": 1,
+     "provenance": "reference",
+     "note": "one seed; the std is the value printed in the paper"
+    },
+    "ade/7b/audited_only": {
+     "mean": 0.598,
+     "std": 0.01,
+     "n_seeds": 1,
+     "provenance": "reference",
+     "note": "one seed; the std is the value printed in the paper"
+    },
+    "ade/7b/substitution": {
+     "mean": 0.531,
+     "std": 0.01,
+     "n_seeds": 1,
+     "provenance": "reference",
+     "note": "one seed; the std is the value printed in the paper"
+    },
+    "ade/7b/ipw": {
+     "mean": 0.632,
+     "std": 0.008,
+     "n_seeds": 1,
+     "provenance": "reference",
+     "note": "one seed; the std is the value printed in the paper"
+    },
+    "ade/7b/care": {
+     "mean": 0.64,
+     "std": 0.006,
+     "n_seeds": 1,
+     "provenance": "reference",
+     "note": "one seed; the std is the value printed in the paper"
+    },
+    "grefcoco/3b/full": {
+     "mean": 0.449,
+     "std": 0.09,
+     "n_seeds": 3,
+     "provenance": "reference",
+     "note": "The run family behind this cell is inferred, see docs/PROVENANCE.md section 5."
+    },
+    "grefcoco/3b/audited_only": {
+     "mean": 0.464,
+     "std": 0.016,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/3b/substitution": {
+     "mean": 0.272,
+     "std": 0.097,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/3b/ipw": {
+     "mean": 0.378,
+     "std": 0.113,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/3b/care": {
+     "mean": 0.455,
+     "std": 0.043,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/7b/full": {
+     "mean": 0.579,
+     "std": 0.007,
+     "n_seeds": 3,
+     "provenance": "reference",
+     "note": "The run family behind this cell is inferred, see docs/PROVENANCE.md section 5."
+    },
+    "grefcoco/7b/audited_only": {
+     "mean": 0.56,
+     "std": 0.045,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/7b/substitution": {
+     "mean": 0.466,
+     "std": 0.052,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/7b/ipw": {
+     "mean": 0.567,
+     "std": 0.008,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/7b/care": {
+     "mean": 0.572,
+     "std": 0.01,
+     "n_seeds": 3,
+     "provenance": "reference"
+    }
+   }
+  },
+  "table1": {
+   "paper_item": "Table 1, checker exploitation, 3B policies",
+   "metric": "nrfr and wr in percent, rog in strong score units; mean over three seeds; PSG at step 60, ADE20K at step 120, gRefCOCO at step 60",
+   "cells": {
+    "psg/cheap/nrfr": {
+     "mean": 34.4,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/cheap/wr": {
+     "mean": 37.1,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/cheap/rog": {
+     "mean": 0.12,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/substitution/nrfr": {
+     "mean": 33.0,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/substitution/wr": {
+     "mean": 35.7,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/substitution/rog": {
+     "mean": 0.13,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/ipw/nrfr": {
+     "mean": 3.8,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/ipw/wr": {
+     "mean": 10.0,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/ipw/rog": {
+     "mean": 0.23,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/care/nrfr": {
+     "mean": 3.4,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/care/wr": {
+     "mean": 9.6,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/care/rog": {
+     "mean": 0.21,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/full/nrfr": {
+     "mean": 2.8,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/full/wr": {
+     "mean": 8.7,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/full/rog": {
+     "mean": 0.26,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/cheap/nrfr": {
+     "mean": 9.8,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/cheap/wr": {
+     "mean": 19.9,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/cheap/rog": {
+     "mean": 0.23,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/substitution/nrfr": {
+     "mean": 11.4,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/substitution/wr": {
+     "mean": 21.1,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/substitution/rog": {
+     "mean": 0.23,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/ipw/nrfr": {
+     "mean": 5.1,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/ipw/wr": {
+     "mean": 15.3,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/ipw/rog": {
+     "mean": 0.28,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/care/nrfr": {
+     "mean": 3.7,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/care/wr": {
+     "mean": 13.1,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/care/rog": {
+     "mean": 0.32,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/full/nrfr": {
+     "mean": 2.4,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/full/wr": {
+     "mean": 9.4,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/full/rog": {
+     "mean": 0.38,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "grefcoco/cheap/nrfr": {
+     "mean": 71.0,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/cheap/wr": {
+     "mean": 68.1,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/cheap/rog": {
+     "mean": -0.2,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/substitution/nrfr": {
+     "mean": 62.7,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/substitution/wr": {
+     "mean": 61.9,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/substitution/rog": {
+     "mean": -0.14,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/ipw/nrfr": {
+     "mean": 3.8,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/ipw/wr": {
+     "mean": 11.6,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/ipw/rog": {
+     "mean": 0.16,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/care/nrfr": {
+     "mean": 5.3,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/care/wr": {
+     "mean": 9.3,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/care/rog": {
+     "mean": 0.18,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/full/nrfr": {
+     "mean": 2.5,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/full/wr": {
+     "mean": 4.9,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/full/rog": {
+     "mean": 0.27,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    }
+   }
+  },
+  "supp_s2": {
+   "paper_item": "Supp. Table S2, calibration table versus cheap score",
+   "metric": "cheap_error and table_error are answer-weighted mean absolute errors; closer is in percent; noise_ratio is CARE over IPW; training answers of the three 3B CARE runs, all logged steps",
+   "cells": {
+    "psg/cheap_error": {
+     "mean": 0.212,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/table_error": {
+     "mean": 0.087,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/closer": {
+     "mean": 86,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/noise_ratio": {
+     "mean": 0.59,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/cheap_error": {
+     "mean": 0.298,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/table_error": {
+     "mean": 0.077,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/closer": {
+     "mean": 89,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/noise_ratio": {
+     "mean": 0.29,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "grefcoco/cheap_error": {
+     "mean": 0.256,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/table_error": {
+     "mean": 0.114,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/closer": {
+     "mean": 79,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/noise_ratio": {
+     "mean": 0.72,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    }
+   }
+  },
+  "supp_s3": {
+   "paper_item": "Supp. Table S3, omission in the final answers",
+   "metric": "omission is the share of labelled categories (gRefCOCO: boxes) missing from the answer, in percent; objects is the mean number of objects listed; 3B policies at step 60, 40 held-out images",
+   "cells": {
+    "psg/untrained/omission": {
+     "mean": 52.1,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/untrained/objects": {
+     "mean": 1.6,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/cheap/omission": {
+     "mean": 62.2,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/cheap/objects": {
+     "mean": 1.1,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/substitution/omission": {
+     "mean": 61.5,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/substitution/objects": {
+     "mean": 1.2,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/ipw/omission": {
+     "mean": 26.0,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/ipw/objects": {
+     "mean": 4.4,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/care/omission": {
+     "mean": 25.3,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/care/objects": {
+     "mean": 4.0,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/full/omission": {
+     "mean": 17.7,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "psg/full/objects": {
+     "mean": 4.1,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/untrained/omission": {
+     "mean": 87.1,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/untrained/objects": {
+     "mean": 1.3,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/cheap/omission": {
+     "mean": 82.4,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/cheap/objects": {
+     "mean": 1.3,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/substitution/omission": {
+     "mean": 82.4,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/substitution/objects": {
+     "mean": 1.1,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/ipw/omission": {
+     "mean": 75.9,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/ipw/objects": {
+     "mean": 3.6,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/care/omission": {
+     "mean": 62.9,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/care/objects": {
+     "mean": 4.4,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/full/omission": {
+     "mean": 46.1,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "ade/full/objects": {
+     "mean": 5.8,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "recomputed"
+    },
+    "grefcoco/untrained/omission": {
+     "mean": 72.2,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/untrained/objects": {
+     "mean": 4.3,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/cheap/omission": {
+     "mean": 89.8,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/cheap/objects": {
+     "mean": 1.2,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/substitution/omission": {
+     "mean": 86.6,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/substitution/objects": {
+     "mean": 1.7,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/ipw/omission": {
+     "mean": 62.1,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/ipw/objects": {
+     "mean": 5.5,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/care/omission": {
+     "mean": 62.3,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/care/objects": {
+     "mean": 5.5,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/full/omission": {
+     "mean": 61.1,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    },
+    "grefcoco/full/objects": {
+     "mean": 4.8,
+     "std": null,
+     "n_seeds": 3,
+     "provenance": "reference"
+    }
+   }
+  }
+ },
+ "gains": {
+  "definition": "gain recovered = (CARE - cheap) / (full - cheap), in percent, from the rounded table cells, rounded half up (62.5 gives 63)",
+  "table2": {
+   "psg/3b": 70,
+   "psg/7b": 95,
+   "ade/3b": 9,
+   "ade/7b": 82,
+   "grefcoco/3b": 81,
+   "grefcoco/7b": 89,
+   "average": 69,
+   "average_over": [
+    "psg/3b",
+    "psg/7b",
+    "ade/3b",
+    "grefcoco/3b",
+    "grefcoco/7b"
+   ],
+   "not_quoted": [
+    "ade/7b"
+   ],
+   "note": "The paper averages over five settings and leaves out ade/7b. Its value 82 follows from the table cells and is not quoted in the paper text."
+  },
+  "table3": {
+   "psg/3b": 65,
+   "ade/3b": 63
+  }
+ },
+ "judge_calls": {
+  "saving_percent": 89.7,
+  "care_calls_per_step": 12.9,
+  "full_calls_per_step": 125.1,
+  "provenance": "recomputed",
+  "note": "PSG, 3B. The paper states the saving. The two call counts are what the shipped logs give (12.93 and 125.07), rounded to one decimal."
+ },
+ "supp_judge_vs_labels": {
+  "about": "Supplement text: the 32B judge against human labels on the audited training answers of the three gRefCOCO CARE runs with the judge, per model size. Rebuilt from your own runs by analysis/supp_gref_judge.py.",
+  "provenance": "reference",
+  "grefcoco/3b": {
+   "answers": 2325,
+   "judge_minus_labels": 0.18,
+   "mean_abs_difference": 0.28,
+   "correlation": 0.33
+  },
+  "grefcoco/7b": {
+   "answers": 2344,
+   "judge_minus_labels": 0.09,
+   "mean_abs_difference": 0.26,
+   "correlation": 0.11
+  }
+ },
+ "fig4_hours": {
+  "unit": "wall-clock hours for 60 training steps, evaluation not counted",
+  "provenance": "reference",
+  "note": "The component values behind the bars are in results/fig4_time.data.json.",
+  "psg/3b": {
+   "full": 1.6,
+   "care": 1.1
+  },
+  "psg/7b": {
+   "full": 2.0,
+   "care": 1.5
+  },
+  "ade/3b": {
+   "full": 2.9,
+   "care": 1.8
+  },
+  "ade/7b": {
+   "full": 3.1,
+   "care": 2.2
+  },
+  "grefcoco/3b": {
+   "full": 1.4,
+   "care": 0.7
+  },
+  "grefcoco/7b": {
+   "full": 1.8,
+   "care": 0.9
+  }
+ }
+}

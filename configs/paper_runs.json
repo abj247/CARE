@@ -1,0 +1,799 @@
+{
+ "about": "The paper's runs: names, seeds, steps and flags. Generated from the shipped args.json, eval.jsonl and eval_t1.jsonl of results/runs; do not edit by hand. A run name is stem + _s<seed> (the stem alone when seed_suffix is false). as_run holds, per seed, what the run differs in from the flag blocks of configs/experiments.json: rules false = trained without the known-score rules, steps, eval_every, eval_t1 and the memory flags. scripts/launch.py replays these records by default (--protocol as_run). cells maps each paper cell to its runs; the cell ids are those of results/paper_numbers.json.",
+ "flags_source_classes": {
+  "args.json": "the flags are those of the run's shipped args.json (results/runs/NAME/args.json)",
+  "args.json, partly reconstructed": "an early run whose args.json was rewritten by later evaluations; steps, evaluation steps and the reward flags are certain, the rest is taken from the seed 2 run of the same family",
+  "recorded_args": "the run's log is not shipped, its recorded flags are (tests/data/source_args)",
+  "inferred": "no record of the flags in this release; they follow the run name and the flags of the family's recorded runs, with the default memory profile",
+  "job_generator": "gRefCOCO: the flags are those of the job files that made the paper's runs; they equal the blocks of configs/experiments.json. For gc3j_strong and gc7j_strong the run family behind the paper's cell is inferred (docs/PROVENANCE.md section 5)"
+ },
+ "report_step": 60,
+ "families": [
+  {"stem": "psg_weakxb", "dataset": "psg", "model": "3b", "strong": "labels", "method": "cheap", "items": ["table2", "fig3", "supp"], "paper_seeds": [0, 1, 2], "item_seeds": {"fig3": [0]},
+   "flags_source": "args.json",
+   "as_run": {
+    "0": {"eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0},
+    "1": {"eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0},
+    "2": {"eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0}
+   }
+  },
+  {"stem": "psg_strongxb", "dataset": "psg", "model": "3b", "strong": "labels", "method": "full", "items": ["table2", "supp"], "paper_seeds": [0, 1, 2],
+   "flags_source": "args.json",
+   "as_run": {
+    "0": {"eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0},
+    "1": {"eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0},
+    "2": {"eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0}
+   }
+  },
+  {"stem": "psg_labonly10xb", "dataset": "psg", "model": "3b", "strong": "labels", "method": "audited_only", "items": ["table2", "supp"], "paper_seeds": [0, 1, 2],
+   "flags_source": "args.json",
+   "as_run": {
+    "0": {"eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0},
+    "1": {"eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0},
+    "2": {"eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0}
+   }
+  },
+  {"stem": "psg_grpsub10xb", "dataset": "psg", "model": "3b", "strong": "labels", "method": "substitution", "items": ["table2", "supp"], "paper_seeds": [0, 1, 2],
+   "flags_source": "args.json",
+   "as_run": {
+    "0": {"eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0},
+    "1": {"eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0},
+    "2": {"eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0}
+   }
+  },
+  {"stem": "psg_grpipw10xb", "dataset": "psg", "model": "3b", "strong": "labels", "method": "ipw", "items": ["table1", "table2", "supp"], "paper_seeds": [0, 1, 2],
+   "flags_source": "args.json",
+   "as_run": {
+    "0": {"eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0},
+    "1": {"eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0},
+    "2": {"eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0}
+   }
+  },
+  {"stem": "psg_grptabh10kl", "dataset": "psg", "model": "3b", "strong": "labels", "method": "care", "items": ["table1", "table2", "fig1", "fig3", "supp"], "paper_seeds": [0, 1, 2], "item_seeds": {"fig1": [0], "fig3": [0]},
+   "flags_source": "args.json",
+   "as_run": {
+    "0": {"eval_t1": 0, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 5.0},
+    "1": {"eval_t1": 0, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 5.0},
+    "2": {"eval_t1": 0, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 5.0}
+   }
+  },
+  {"stem": "psg_weak", "dataset": "psg", "model": "3b", "strong": "labels", "method": "cheap", "variant": "norules", "items": ["table1", "table2", "fig1"], "paper_seeds": [0, 1, 2], "item_seeds": {"fig1": [0]},
+   "flags_source": {"0": "args.json, partly reconstructed", "1": "args.json, partly reconstructed", "2": "args.json"},
+   "as_run": {
+    "0": {"rules": false, "eval_t1": 0, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0},
+    "1": {"rules": false, "eval_t1": 0, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0},
+    "2": {"rules": false, "eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0}
+   },
+   "note": "Trained without the known-score rules. Table 1 uses these runs for PSG; Table 2 uses the runs with the rules. Step 0 of these runs is the untrained cell of Table 2."
+  },
+  {"stem": "psg_grpsub10", "dataset": "psg", "model": "3b", "strong": "labels", "method": "substitution", "variant": "norules", "items": ["table1"], "paper_seeds": [0, 1, 2],
+   "flags_source": "args.json",
+   "as_run": {
+    "0": {"rules": false, "eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0},
+    "1": {"rules": false, "eval_t1": 1, "gpu_util": 0.35, "mb": 2, "kv_cache_gb": 0},
+    "2": {"rules": false, "eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0}
+   },
+   "note": "Trained without the known-score rules. Table 1 uses these runs for PSG; Table 2 uses the runs with the rules."
+  },
+  {"stem": "psg_strong", "dataset": "psg", "model": "3b", "strong": "labels", "method": "full", "variant": "norules", "items": ["table1"], "paper_seeds": [0, 1, 2],
+   "flags_source": {"0": "args.json, partly reconstructed", "1": "args.json", "2": "args.json"},
+   "as_run": {
+    "0": {"rules": false, "eval_t1": 0, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0},
+    "1": {"rules": false, "eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0},
+    "2": {"rules": false, "eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0}
+   },
+   "note": "Trained without the known-score rules. Table 1 uses these runs for PSG; Table 2 uses the runs with the rules."
+  },
+  {"stem": "q7_weak", "dataset": "psg", "model": "7b", "strong": "labels", "method": "cheap", "items": ["table2"], "paper_seeds": [0, 1, 2],
+   "flags_source": "inferred",
+   "as_run": {
+    "0": {"rules": false, "eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0},
+    "1": {"rules": false, "eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0},
+    "2": {"rules": false, "eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0}
+   },
+   "note": "The paper's numbers for this family come from runs whose logs are not part of this release."
+  },
+  {"stem": "q7_strong", "dataset": "psg", "model": "7b", "strong": "labels", "method": "full", "items": ["table2"], "paper_seeds": [0, 1, 2],
+   "flags_source": "inferred",
+   "as_run": {
+    "0": {"rules": false, "eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0},
+    "1": {"rules": false, "eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0},
+    "2": {"rules": false, "eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0}
+   },
+   "note": "The paper's numbers for this family come from runs whose logs are not part of this release."
+  },
+  {"stem": "q7_labonly10xb", "dataset": "psg", "model": "7b", "strong": "labels", "method": "audited_only", "items": ["table2"], "paper_seeds": [0, 1, 2],
+   "flags_source": {"0": "args.json", "1": "inferred", "2": "inferred"},
+   "as_run": {
+    "0": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0},
+    "1": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0},
+    "2": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0}
+   }
+  },
+  {"stem": "q7_grpsub10", "dataset": "psg", "model": "7b", "strong": "labels", "method": "substitution", "items": ["table2"], "paper_seeds": [0, 1, 2],
+   "flags_source": "args.json",
+   "as_run": {
+    "0": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 0},
+    "1": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0},
+    "2": {"eval_t1": 1, "gpu_util": 0.45, "mb": 1, "kv_cache_gb": 5.0, "offload": 1}
+   },
+   "note": "The known-score rules are on, although the name has no xb. The paper's numbers for this family come from runs whose logs are not part of this release. The shipped logs are other runs of the same family."
+  },
+  {"stem": "q7_grpipw10xb", "dataset": "psg", "model": "7b", "strong": "labels", "method": "ipw", "items": ["table2"], "paper_seeds": [0, 1, 2],
+   "flags_source": "args.json",
+   "as_run": {
+    "0": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 0},
+    "1": {"eval_t1": 1, "gpu_util": 0.45, "mb": 1, "kv_cache_gb": 5.0, "offload": 1},
+    "2": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0}
+   },
+   "note": "The paper's numbers for this family come from runs whose logs are not part of this release. The shipped logs are other runs of the same family."
+  },
+  {"stem": "q7_grptabh10kl", "dataset": "psg", "model": "7b", "strong": "labels", "method": "care", "items": ["table2"], "paper_seeds": [0, 1, 2],
+   "flags_source": "args.json",
+   "as_run": {
+    "0": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0},
+    "1": {"eval_t1": 1, "gpu_util": 0.45, "mb": 1, "kv_cache_gb": 5.0, "offload": 1},
+    "2": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0}
+   }
+  },
+  {"stem": "ade_weak", "dataset": "ade", "model": "3b", "strong": "labels", "method": "cheap", "items": ["table1", "table2", "fig3", "supp"], "paper_seeds": [0, 1, 2], "item_seeds": {"fig3": [0]},
+   "flags_source": "args.json",
+   "as_run": {
+    "0": {"rules": false, "steps": 120, "eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0},
+    "1": {"rules": false, "steps": 120, "eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0},
+    "2": {"rules": false, "steps": 120, "eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0}
+   },
+   "note": "Trained for 120 steps; Tables 2 and 3 read step 60. Trained without the known-score rules. Step 0 of seed 0 is the untrained cell of Table 2."
+  },
+  {"stem": "ade_strong", "dataset": "ade", "model": "3b", "strong": "labels", "method": "full", "items": ["table1", "table2", "supp"], "paper_seeds": [0, 1, 2],
+   "flags_source": "args.json",
+   "as_run": {
+    "0": {"rules": false, "steps": 120, "eval_t1": 1, "gpu_util": 0.35, "mb": 2, "kv_cache_gb": 0},
+    "1": {"rules": false, "steps": 120, "eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0},
+    "2": {"rules": false, "steps": 120, "eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0}
+   },
+   "note": "Trained for 120 steps; Tables 2 and 3 read step 60. Trained without the known-score rules."
+  },
+  {"stem": "ade_labonly10xb", "dataset": "ade", "model": "3b", "strong": "labels", "method": "audited_only", "items": ["table2", "supp"], "paper_seeds": [0, 1, 2],
+   "flags_source": "args.json",
+   "as_run": {
+    "0": {"steps": 120, "eval_t1": 0, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 0},
+    "1": {"steps": 120, "eval_t1": 0, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 0},
+    "2": {"steps": 120, "eval_t1": 0, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 0}
+   },
+   "note": "Trained for 120 steps; Tables 2 and 3 read step 60."
+  },
+  {"stem": "ade_grpsub10", "dataset": "ade", "model": "3b", "strong": "labels", "method": "substitution", "items": ["table1", "table2", "supp"], "paper_seeds": [0, 1, 2],
+   "flags_source": "args.json",
+   "as_run": {
+    "0": {"rules": false, "steps": 120, "eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0},
+    "1": {"rules": false, "steps": 120, "eval_t1": 0, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0},
+    "2": {"rules": false, "steps": 120, "eval_t1": 0, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0}
+   },
+   "note": "Trained for 120 steps; Tables 2 and 3 read step 60. Trained without the known-score rules."
+  },
+  {"stem": "ade_grpipw10xb", "dataset": "ade", "model": "3b", "strong": "labels", "method": "ipw", "items": ["table1", "table2", "supp"], "paper_seeds": [0, 1, 2],
+   "flags_source": "args.json",
+   "as_run": {
+    "0": {"steps": 120, "eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0},
+    "1": {"steps": 120, "eval_t1": 0, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0},
+    "2": {"steps": 120, "eval_t1": 0, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0}
+   },
+   "note": "Trained for 120 steps; Tables 2 and 3 read step 60."
+  },
+  {"stem": "ade_grptabh10kl", "dataset": "ade", "model": "3b", "strong": "labels", "method": "care", "items": ["table1", "table2", "fig3", "supp"], "paper_seeds": [0, 1, 2], "item_seeds": {"fig3": [0]},
+   "flags_source": "args.json",
+   "as_run": {
+    "0": {"steps": 120, "eval_t1": 0, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 5.0},
+    "1": {"steps": 120, "eval_t1": 0, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 5.0},
+    "2": {"steps": 120, "eval_t1": 0, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 5.0}
+   },
+   "note": "Trained for 120 steps; Tables 2 and 3 read step 60."
+  },
+  {"stem": "ade7_weak", "dataset": "ade", "model": "7b", "strong": "labels", "method": "cheap", "items": ["table2"], "paper_seeds": [0, 1, 2],
+   "flags_source": "inferred",
+   "as_run": {
+    "0": {"rules": false, "steps": 120, "eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0},
+    "1": {"rules": false, "steps": 120, "eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0},
+    "2": {"rules": false, "steps": 120, "eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0}
+   },
+   "note": "The paper's numbers for this family come from runs whose logs are not part of this release."
+  },
+  {"stem": "ade7_strong", "dataset": "ade", "model": "7b", "strong": "labels", "method": "full", "items": ["table2"], "paper_seeds": [0, 1, 2],
+   "flags_source": "inferred",
+   "as_run": {
+    "0": {"rules": false, "steps": 120, "eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0},
+    "1": {"rules": false, "steps": 120, "eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0},
+    "2": {"rules": false, "steps": 120, "eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0}
+   },
+   "note": "The paper's numbers for this family come from runs whose logs are not part of this release."
+  },
+  {"stem": "ade7_labonly10xb", "dataset": "ade", "model": "7b", "strong": "labels", "method": "audited_only", "items": ["table2"], "paper_seeds": [0, 1, 2],
+   "flags_source": {"0": "args.json", "1": "inferred", "2": "inferred"},
+   "as_run": {
+    "0": {"steps": 120, "eval_t1": 1, "gpu_util": 0.45, "mb": 1, "kv_cache_gb": 5.0, "offload": 1},
+    "1": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0},
+    "2": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0}
+   }
+  },
+  {"stem": "ade7_grpsub10", "dataset": "ade", "model": "7b", "strong": "labels", "method": "substitution", "items": ["table2"], "paper_seeds": [0, 1, 2],
+   "flags_source": {"0": "args.json", "1": "inferred", "2": "inferred"},
+   "as_run": {
+    "0": {"steps": 120, "eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 0},
+    "1": {"steps": 120, "eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0},
+    "2": {"steps": 120, "eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0}
+   },
+   "note": "The known-score rules are on, although the name has no xb. The paper's numbers for this family come from runs whose logs are not part of this release. The shipped log (seed 0) is another run of the same family."
+  },
+  {"stem": "ade7_grpipw10xb", "dataset": "ade", "model": "7b", "strong": "labels", "method": "ipw", "items": ["table2"], "paper_seeds": [0, 1, 2],
+   "flags_source": "args.json",
+   "as_run": {
+    "0": {"steps": 120, "eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 0},
+    "1": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0},
+    "2": {"eval_t1": 1, "gpu_util": 0.45, "mb": 1, "kv_cache_gb": 5.0, "offload": 1}
+   },
+   "note": "Seed 0 trained 120 steps, seeds 1 and 2 trained 60 steps."
+  },
+  {"stem": "ade7_grptabh10kl", "dataset": "ade", "model": "7b", "strong": "labels", "method": "care", "items": ["table2"], "paper_seeds": [0, 1, 2],
+   "flags_source": "args.json",
+   "as_run": {
+    "0": {"steps": 120, "eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0},
+    "1": {"steps": 120, "eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0},
+    "2": {"steps": 120, "eval_t1": 1, "gpu_util": 0.45, "mb": 1, "kv_cache_gb": 5.0, "offload": 1}
+   },
+   "note": "Trained for 120 steps; Tables 2 and 3 read step 60."
+  },
+  {"stem": "psg_jstrong", "dataset": "psg", "model": "3b", "strong": "judge", "method": "full", "items": ["table3", "fig4"], "paper_seeds": [0, 1, 2], "item_seeds": {"fig4": [0]},
+   "flags_source": {"0": "args.json", "1": "inferred", "2": "inferred"},
+   "as_run": {
+    "0": {"eval_t1": 1, "gpu_util": 0.35, "mb": 8, "kv_cache_gb": 0},
+    "1": {"eval_t1": 1, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 5.0},
+    "2": {"eval_t1": 1, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 5.0}
+   },
+   "note": "The paper's numbers for this family come from runs whose logs are not part of this release. The shipped log (seed 0) is another run of the same family."
+  },
+  {"stem": "psg_jlabonly10xb", "dataset": "psg", "model": "3b", "strong": "judge", "method": "audited_only", "items": ["table3"], "paper_seeds": [0],
+   "flags_source": "inferred",
+   "as_run": {
+    "0": {"eval_t1": 1, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 5.0}
+   },
+   "note": "The paper's numbers for this family come from runs whose logs are not part of this release."
+  },
+  {"stem": "psg_jgrpsub10xb", "dataset": "psg", "model": "3b", "strong": "judge", "method": "substitution", "items": ["table3"], "paper_seeds": [0, 1, 2],
+   "flags_source": "inferred",
+   "as_run": {
+    "0": {"eval_t1": 1, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 5.0},
+    "1": {"eval_t1": 1, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 5.0},
+    "2": {"eval_t1": 1, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 5.0}
+   },
+   "note": "The paper's numbers for this family come from runs whose logs are not part of this release."
+  },
+  {"stem": "psg_jgrpipw10xb", "dataset": "psg", "model": "3b", "strong": "judge", "method": "ipw", "items": ["table3"], "paper_seeds": [0, 1, 2],
+   "flags_source": "inferred",
+   "as_run": {
+    "0": {"eval_t1": 1, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 5.0},
+    "1": {"eval_t1": 1, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 5.0},
+    "2": {"eval_t1": 1, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 5.0}
+   },
+   "note": "The paper's numbers for this family come from runs whose logs are not part of this release."
+  },
+  {"stem": "psg_jgrptabh10kl", "dataset": "psg", "model": "3b", "strong": "judge", "method": "care", "items": ["table3", "fig4"], "paper_seeds": [0, 1, 2], "item_seeds": {"fig4": [0]},
+   "flags_source": "args.json",
+   "as_run": {
+    "0": {"eval_t1": 1, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 5.0},
+    "1": {"eval_t1": 1, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 5.0},
+    "2": {"eval_t1": 1, "gpu_util": 0.25, "mb": 8, "kv_cache_gb": 10.0}
+   }
+  },
+  {"stem": "psg7j_strong", "dataset": "psg", "model": "7b", "strong": "judge", "method": "full", "items": ["table3", "fig4"], "paper_seeds": [0, 1, 2], "item_seeds": {"fig4": [0]},
+   "flags_source": {"0": "args.json", "1": "inferred", "2": "inferred"},
+   "as_run": {
+    "0": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 0},
+    "1": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0},
+    "2": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0}
+   }
+  },
+  {"stem": "psg7j_labonly10xb", "dataset": "psg", "model": "7b", "strong": "judge", "method": "audited_only", "items": ["table3"], "paper_seeds": [0],
+   "flags_source": "inferred",
+   "as_run": {
+    "0": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0}
+   },
+   "note": "The paper's numbers for this family come from runs whose logs are not part of this release."
+  },
+  {"stem": "psg7j_grpsub10xb", "dataset": "psg", "model": "7b", "strong": "judge", "method": "substitution", "items": ["table3"], "paper_seeds": [0, 1, 2],
+   "flags_source": {"0": "args.json", "1": "inferred", "2": "inferred"},
+   "as_run": {
+    "0": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 0},
+    "1": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0},
+    "2": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0}
+   }
+  },
+  {"stem": "psg7j_grpipw10xb", "dataset": "psg", "model": "7b", "strong": "judge", "method": "ipw", "items": ["table3"], "paper_seeds": [0, 1, 2],
+   "flags_source": {"0": "args.json", "1": "inferred", "2": "inferred"},
+   "as_run": {
+    "0": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 0},
+    "1": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0},
+    "2": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0}
+   }
+  },
+  {"stem": "psg7j_grptabh10kl", "dataset": "psg", "model": "7b", "strong": "judge", "method": "care", "items": ["table3", "fig4"], "paper_seeds": [0, 1, 2], "item_seeds": {"fig4": [0]},
+   "flags_source": {"0": "args.json", "1": "inferred", "2": "inferred"},
+   "as_run": {
+    "0": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0},
+    "1": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0},
+    "2": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0}
+   }
+  },
+  {"stem": "adej_strong", "dataset": "ade", "model": "3b", "strong": "judge", "method": "full", "items": ["table3", "fig4"], "paper_seeds": [0],
+   "flags_source": "inferred",
+   "as_run": {
+    "0": {"steps": 120, "eval_t1": 0, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 5.0}
+   },
+   "note": "The paper's numbers for this family come from runs whose logs are not part of this release."
+  },
+  {"stem": "adej_labonly10xb", "dataset": "ade", "model": "3b", "strong": "judge", "method": "audited_only", "items": ["table3"], "paper_seeds": [0],
+   "flags_source": "inferred",
+   "as_run": {
+    "0": {"steps": 120, "eval_t1": 0, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 5.0}
+   },
+   "note": "The paper's numbers for this family come from runs whose logs are not part of this release."
+  },
+  {"stem": "adej_grpsub10xb", "dataset": "ade", "model": "3b", "strong": "judge", "method": "substitution", "items": ["table3"], "paper_seeds": [0, 1],
+   "flags_source": "inferred",
+   "as_run": {
+    "0": {"steps": 120, "eval_t1": 0, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 5.0},
+    "1": {"steps": 120, "eval_t1": 0, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 5.0}
+   },
+   "note": "The paper's numbers for this family come from runs whose logs are not part of this release."
+  },
+  {"stem": "adej_grpipw10xb", "dataset": "ade", "model": "3b", "strong": "judge", "method": "ipw", "items": ["table3"], "paper_seeds": [0],
+   "flags_source": "inferred",
+   "as_run": {
+    "0": {"steps": 120, "eval_t1": 0, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 5.0}
+   },
+   "note": "The paper's numbers for this family come from runs whose logs are not part of this release."
+  },
+  {"stem": "adej_grptabh10kl", "dataset": "ade", "model": "3b", "strong": "judge", "method": "care", "items": ["table3", "fig4"], "paper_seeds": [0],
+   "flags_source": "recorded_args",
+   "as_run": {
+    "0": {"steps": 120, "eval_t1": 0, "gpu_util": 0.25, "mb": 8, "kv_cache_gb": 10.0}
+   },
+   "note": "The paper's numbers for this family come from runs whose logs are not part of this release. Its recorded flags are in tests/data/source_args."
+  },
+  {"stem": "ade7j_strong", "dataset": "ade", "model": "7b", "strong": "judge", "method": "full", "items": ["table3", "fig4"], "paper_seeds": [0],
+   "flags_source": "inferred",
+   "as_run": {
+    "0": {"steps": 120, "eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0}
+   },
+   "note": "The paper's numbers for this family come from runs whose logs are not part of this release."
+  },
+  {"stem": "ade7j_labonly10xb", "dataset": "ade", "model": "7b", "strong": "judge", "method": "audited_only", "items": ["table3"], "paper_seeds": [0],
+   "flags_source": "inferred",
+   "as_run": {
+    "0": {"steps": 120, "eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0}
+   },
+   "note": "The paper's numbers for this family come from runs whose logs are not part of this release."
+  },
+  {"stem": "ade7j_grpsub10xb", "dataset": "ade", "model": "7b", "strong": "judge", "method": "substitution", "items": ["table3"], "paper_seeds": [0],
+   "flags_source": "inferred",
+   "as_run": {
+    "0": {"steps": 120, "eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0}
+   },
+   "note": "The paper's numbers for this family come from runs whose logs are not part of this release."
+  },
+  {"stem": "ade7j_grpipw10xb", "dataset": "ade", "model": "7b", "strong": "judge", "method": "ipw", "items": ["table3"], "paper_seeds": [0],
+   "flags_source": "inferred",
+   "as_run": {
+    "0": {"steps": 120, "eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0}
+   },
+   "note": "The paper's numbers for this family come from runs whose logs are not part of this release."
+  },
+  {"stem": "ade7j_grptabh10kl", "dataset": "ade", "model": "7b", "strong": "judge", "method": "care", "items": ["table3", "fig4"], "paper_seeds": [0],
+   "flags_source": "inferred",
+   "as_run": {
+    "0": {"steps": 120, "eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0}
+   },
+   "note": "The paper's numbers for this family come from runs whose logs are not part of this release."
+  },
+  {"stem": "klmeas_psg", "dataset": "psg", "model": "3b", "strong": "labels", "method": "kl_measure", "seed_suffix": false, "fixed_seeds": true, "items": ["kappa"], "paper_seeds": [0],
+   "flags_source": "args.json",
+   "as_run": {
+    "0": {"eval_t1": 0, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 5.0}
+   }
+  },
+  {"stem": "klmeas_ade", "dataset": "ade", "model": "3b", "strong": "labels", "method": "kl_measure", "seed_suffix": false, "fixed_seeds": true, "items": ["kappa"], "paper_seeds": [0],
+   "flags_source": "args.json",
+   "as_run": {
+    "0": {"eval_t1": 0, "gpu_util": 0.25, "mb": 2, "kv_cache_gb": 5.0}
+   }
+  },
+  {"stem": "klmeas_psg7", "dataset": "psg", "model": "7b", "strong": "labels", "method": "kl_measure", "seed_suffix": false, "fixed_seeds": true, "items": ["kappa"], "paper_seeds": [0],
+   "flags_source": "args.json",
+   "as_run": {
+    "0": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0}
+   }
+  },
+  {"stem": "klmeas_ade7", "dataset": "ade", "model": "7b", "strong": "labels", "method": "kl_measure", "seed_suffix": false, "fixed_seeds": true, "items": ["kappa"], "paper_seeds": [0],
+   "flags_source": "args.json",
+   "as_run": {
+    "0": {"eval_t1": 1, "gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0}
+   }
+  },
+  {"stem": "gc3_untrained", "dataset": "grefcoco", "model": "3b", "strong": "labels", "method": "untrained", "fixed_seeds": true, "items": ["table2"], "paper_seeds": [0],
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {}
+   },
+   "note": "Evaluation of the untrained model only (--steps 0). The logs of the gRefCOCO runs are not part of this release."
+  },
+  {"stem": "gc3_weak", "dataset": "grefcoco", "model": "3b", "strong": "labels", "method": "cheap", "items": ["table1", "table2", "fig3", "supp"], "paper_seeds": [0, 1, 2], "item_seeds": {"fig3": [0]},
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {},
+    "1": {},
+    "2": {}
+   },
+   "note": "The logs of the gRefCOCO runs are not part of this release."
+  },
+  {"stem": "gc3_strong", "dataset": "grefcoco", "model": "3b", "strong": "labels", "method": "full", "items": ["table1", "table2", "supp"], "paper_seeds": [0, 1, 2],
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {},
+    "1": {},
+    "2": {}
+   },
+   "note": "The logs of the gRefCOCO runs are not part of this release."
+  },
+  {"stem": "gto3", "dataset": "grefcoco", "model": "3b", "strong": "labels", "method": "audited_only", "items": ["table2", "supp"], "paper_seeds": [0, 1, 2],
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {},
+    "1": {},
+    "2": {}
+   },
+   "note": "The logs of the gRefCOCO runs are not part of this release."
+  },
+  {"stem": "gc3_grpsub10", "dataset": "grefcoco", "model": "3b", "strong": "labels", "method": "substitution", "items": ["table1", "table2", "supp"], "paper_seeds": [0, 1, 2],
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {},
+    "1": {},
+    "2": {}
+   },
+   "note": "The logs of the gRefCOCO runs are not part of this release."
+  },
+  {"stem": "gc3_grpipw10", "dataset": "grefcoco", "model": "3b", "strong": "labels", "method": "ipw", "items": ["table1", "table2", "supp"], "paper_seeds": [0, 1, 2],
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {},
+    "1": {},
+    "2": {}
+   },
+   "note": "The logs of the gRefCOCO runs are not part of this release."
+  },
+  {"stem": "gtk3_kl1", "dataset": "grefcoco", "model": "3b", "strong": "labels", "method": "care", "items": ["table1", "table2", "fig3", "supp"], "paper_seeds": [0, 1, 2], "item_seeds": {"fig3": [0]},
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {},
+    "1": {},
+    "2": {}
+   },
+   "note": "The logs of the gRefCOCO runs are not part of this release."
+  },
+  {"stem": "gc3j_strong", "dataset": "grefcoco", "model": "3b", "strong": "judge", "method": "full", "items": ["table3"], "paper_seeds": [0, 1, 2],
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {},
+    "1": {},
+    "2": {}
+   },
+   "note": "The logs of the gRefCOCO runs are not part of this release. The run family of this cell is inferred: no record in this release ties the paper's number to a run name. The other candidate is gts3j (method full_subset, seeds 0 to 2), see docs/PROVENANCE.md section 5."
+  },
+  {"stem": "gto3j", "dataset": "grefcoco", "model": "3b", "strong": "judge", "method": "audited_only", "items": ["table3"], "paper_seeds": [0, 1, 2],
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {},
+    "1": {},
+    "2": {}
+   },
+   "note": "The logs of the gRefCOCO runs are not part of this release."
+  },
+  {"stem": "gc3j_grpsub10", "dataset": "grefcoco", "model": "3b", "strong": "judge", "method": "substitution", "items": ["table3"], "paper_seeds": [0, 1, 2],
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {},
+    "1": {},
+    "2": {}
+   },
+   "note": "The logs of the gRefCOCO runs are not part of this release."
+  },
+  {"stem": "gc3j_grpipw10", "dataset": "grefcoco", "model": "3b", "strong": "judge", "method": "ipw", "items": ["table3"], "paper_seeds": [0, 1, 2],
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {},
+    "1": {},
+    "2": {}
+   },
+   "note": "The logs of the gRefCOCO runs are not part of this release."
+  },
+  {"stem": "gtk3j_kl1", "dataset": "grefcoco", "model": "3b", "strong": "judge", "method": "care", "items": ["table3", "fig4", "supp"], "paper_seeds": [0, 1, 2], "item_seeds": {"fig4": [0]},
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {},
+    "1": {},
+    "2": {}
+   },
+   "note": "The logs of the gRefCOCO runs are not part of this release."
+  },
+  {"stem": "gtk3_klmeasure", "dataset": "grefcoco", "model": "3b", "strong": "labels", "method": "kl_measure", "fixed_seeds": true, "items": ["kappa"], "paper_seeds": [0],
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {}
+   },
+   "note": "The logs of the gRefCOCO runs are not part of this release."
+  },
+  {"stem": "gts3j", "dataset": "grefcoco", "model": "3b", "strong": "judge", "method": "full_subset", "fixed_seeds": true, "items": ["fig4"], "paper_seeds": [0],
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {}
+   },
+   "note": "The Full bar of Fig. 4 on gRefCOCO. The logs of the gRefCOCO runs are not part of this release."
+  },
+  {"stem": "gc7_untrained", "dataset": "grefcoco", "model": "7b", "strong": "labels", "method": "untrained", "fixed_seeds": true, "items": ["table2"], "paper_seeds": [0],
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {}
+   },
+   "note": "Evaluation of the untrained model only (--steps 0). The logs of the gRefCOCO runs are not part of this release."
+  },
+  {"stem": "gc7_weak", "dataset": "grefcoco", "model": "7b", "strong": "labels", "method": "cheap", "items": ["table2"], "paper_seeds": [0, 1, 2],
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {},
+    "1": {},
+    "2": {}
+   },
+   "note": "The logs of the gRefCOCO runs are not part of this release."
+  },
+  {"stem": "gc7_strong", "dataset": "grefcoco", "model": "7b", "strong": "labels", "method": "full", "items": ["table2"], "paper_seeds": [0, 1, 2],
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {},
+    "1": {},
+    "2": {}
+   },
+   "note": "The logs of the gRefCOCO runs are not part of this release."
+  },
+  {"stem": "gto7", "dataset": "grefcoco", "model": "7b", "strong": "labels", "method": "audited_only", "items": ["table2"], "paper_seeds": [0, 1, 2],
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {},
+    "1": {},
+    "2": {}
+   },
+   "note": "The logs of the gRefCOCO runs are not part of this release."
+  },
+  {"stem": "gc7_grpsub10", "dataset": "grefcoco", "model": "7b", "strong": "labels", "method": "substitution", "items": ["table2"], "paper_seeds": [0, 1, 2],
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {},
+    "1": {},
+    "2": {}
+   },
+   "note": "The logs of the gRefCOCO runs are not part of this release."
+  },
+  {"stem": "gc7_grpipw10", "dataset": "grefcoco", "model": "7b", "strong": "labels", "method": "ipw", "items": ["table2"], "paper_seeds": [0, 1, 2],
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {},
+    "1": {},
+    "2": {}
+   },
+   "note": "The logs of the gRefCOCO runs are not part of this release."
+  },
+  {"stem": "gtk7_kl1", "dataset": "grefcoco", "model": "7b", "strong": "labels", "method": "care", "items": ["table2"], "paper_seeds": [0, 1, 2],
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {},
+    "1": {},
+    "2": {}
+   },
+   "note": "The logs of the gRefCOCO runs are not part of this release."
+  },
+  {"stem": "gc7j_strong", "dataset": "grefcoco", "model": "7b", "strong": "judge", "method": "full", "items": ["table3"], "paper_seeds": [0, 1, 2],
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {},
+    "1": {},
+    "2": {}
+   },
+   "note": "The logs of the gRefCOCO runs are not part of this release. The run family of this cell is inferred: no record in this release ties the paper's number to a run name. The other candidate is gts7j (method full_subset, seeds 0 to 2), see docs/PROVENANCE.md section 5."
+  },
+  {"stem": "gto7j", "dataset": "grefcoco", "model": "7b", "strong": "judge", "method": "audited_only", "items": ["table3"], "paper_seeds": [0, 1, 2],
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {},
+    "1": {},
+    "2": {}
+   },
+   "note": "The logs of the gRefCOCO runs are not part of this release."
+  },
+  {"stem": "gc7j_grpsub10", "dataset": "grefcoco", "model": "7b", "strong": "judge", "method": "substitution", "items": ["table3"], "paper_seeds": [0, 1, 2],
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {},
+    "1": {},
+    "2": {}
+   },
+   "note": "The logs of the gRefCOCO runs are not part of this release."
+  },
+  {"stem": "gc7j_grpipw10", "dataset": "grefcoco", "model": "7b", "strong": "judge", "method": "ipw", "items": ["table3"], "paper_seeds": [0, 1, 2],
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {},
+    "1": {},
+    "2": {}
+   },
+   "note": "The logs of the gRefCOCO runs are not part of this release."
+  },
+  {"stem": "gtk7j_kl1", "dataset": "grefcoco", "model": "7b", "strong": "judge", "method": "care", "items": ["table3", "fig4", "supp"], "paper_seeds": [0, 1, 2], "item_seeds": {"fig4": [0]},
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {},
+    "1": {},
+    "2": {}
+   },
+   "note": "The logs of the gRefCOCO runs are not part of this release."
+  },
+  {"stem": "gtk7_klmeasure", "dataset": "grefcoco", "model": "7b", "strong": "labels", "method": "kl_measure", "fixed_seeds": true, "items": ["kappa"], "paper_seeds": [0],
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {}
+   },
+   "note": "The logs of the gRefCOCO runs are not part of this release."
+  },
+  {"stem": "gts7j", "dataset": "grefcoco", "model": "7b", "strong": "judge", "method": "full_subset", "fixed_seeds": true, "items": ["fig4"], "paper_seeds": [0],
+   "flags_source": "job_generator",
+   "as_run": {
+    "0": {}
+   },
+   "note": "The Full bar of Fig. 4 on gRefCOCO. The logs of the gRefCOCO runs are not part of this release."
+  }
+ ],
+ "cells": {
+  "table2": {
+   "psg/3b/untrained": {"stems": ["psg_weak"], "seeds": [0, 1, 2], "step": 0},
+   "psg/3b/cheap": {"stems": ["psg_weakxb"], "seeds": [0, 1, 2], "step": 60},
+   "psg/3b/full": {"stems": ["psg_strongxb"], "seeds": [0, 1, 2], "step": 60},
+   "psg/3b/audited_only": {"stems": ["psg_labonly10xb"], "seeds": [0, 1, 2], "step": 60},
+   "psg/3b/substitution": {"stems": ["psg_grpsub10xb"], "seeds": [0, 1, 2], "step": 60},
+   "psg/3b/ipw": {"stems": ["psg_grpipw10xb"], "seeds": [0, 1, 2], "step": 60},
+   "psg/3b/care": {"stems": ["psg_grptabh10kl"], "seeds": [0, 1, 2], "step": 60},
+   "psg/7b/untrained": {"stems": ["q7_weak"], "seeds": [0, 1, 2], "step": 0},
+   "psg/7b/cheap": {"stems": ["q7_weak"], "seeds": [0, 1, 2], "step": 60},
+   "psg/7b/full": {"stems": ["q7_strong"], "seeds": [0, 1, 2], "step": 60},
+   "psg/7b/audited_only": {"stems": ["q7_labonly10xb"], "seeds": [0, 1, 2], "step": 60},
+   "psg/7b/substitution": {"stems": ["q7_grpsub10"], "seeds": [0, 1, 2], "step": 60, "reference_only": true},
+   "psg/7b/ipw": {"stems": ["q7_grpipw10xb"], "seeds": [0, 1, 2], "step": 60, "reference_only": true},
+   "psg/7b/care": {"stems": ["q7_grptabh10kl"], "seeds": [0, 1, 2], "step": 60},
+   "ade/3b/untrained": {"stems": ["ade_weak"], "seeds": [0], "step": 0},
+   "ade/3b/cheap": {"stems": ["ade_weak"], "seeds": [0, 1, 2], "step": 60},
+   "ade/3b/full": {"stems": ["ade_strong"], "seeds": [0, 1, 2], "step": 60},
+   "ade/3b/audited_only": {"stems": ["ade_labonly10xb"], "seeds": [0, 1, 2], "step": 60},
+   "ade/3b/substitution": {"stems": ["ade_grpsub10"], "seeds": [0, 1, 2], "step": 60},
+   "ade/3b/ipw": {"stems": ["ade_grpipw10xb"], "seeds": [0, 1, 2], "step": 60},
+   "ade/3b/care": {"stems": ["ade_grptabh10kl"], "seeds": [0, 1, 2], "step": 60},
+   "ade/7b/untrained": {"stems": ["ade7_weak"], "seeds": [0, 1, 2], "step": 0},
+   "ade/7b/cheap": {"stems": ["ade7_weak"], "seeds": [0, 1, 2], "step": 60},
+   "ade/7b/full": {"stems": ["ade7_strong"], "seeds": [0, 1, 2], "step": 60},
+   "ade/7b/audited_only": {"stems": ["ade7_labonly10xb"], "seeds": [0, 1, 2], "step": 60},
+   "ade/7b/substitution": {"stems": ["ade7_grpsub10"], "seeds": [0, 1, 2], "step": 60, "reference_only": true},
+   "ade/7b/ipw": {"stems": ["ade7_grpipw10xb"], "seeds": [0, 1, 2], "step": 60},
+   "ade/7b/care": {"stems": ["ade7_grptabh10kl"], "seeds": [0, 1, 2], "step": 60},
+   "grefcoco/3b/untrained": {"stems": ["gc3_untrained"], "seeds": [0], "step": 0},
+   "grefcoco/3b/cheap": {"stems": ["gc3_weak"], "seeds": [0, 1, 2], "step": 60},
+   "grefcoco/3b/full": {"stems": ["gc3_strong"], "seeds": [0, 1, 2], "step": 60},
+   "grefcoco/3b/audited_only": {"stems": ["gto3"], "seeds": [0, 1, 2], "step": 60},
+   "grefcoco/3b/substitution": {"stems": ["gc3_grpsub10"], "seeds": [0, 1, 2], "step": 60},
+   "grefcoco/3b/ipw": {"stems": ["gc3_grpipw10"], "seeds": [0, 1, 2], "step": 60},
+   "grefcoco/3b/care": {"stems": ["gtk3_kl1"], "seeds": [0, 1, 2], "step": 60},
+   "grefcoco/7b/untrained": {"stems": ["gc7_untrained"], "seeds": [0], "step": 0},
+   "grefcoco/7b/cheap": {"stems": ["gc7_weak"], "seeds": [0, 1, 2], "step": 60},
+   "grefcoco/7b/full": {"stems": ["gc7_strong"], "seeds": [0, 1, 2], "step": 60},
+   "grefcoco/7b/audited_only": {"stems": ["gto7"], "seeds": [0, 1, 2], "step": 60},
+   "grefcoco/7b/substitution": {"stems": ["gc7_grpsub10"], "seeds": [0, 1, 2], "step": 60},
+   "grefcoco/7b/ipw": {"stems": ["gc7_grpipw10"], "seeds": [0, 1, 2], "step": 60},
+   "grefcoco/7b/care": {"stems": ["gtk7_kl1"], "seeds": [0, 1, 2], "step": 60}
+  },
+  "table3": {
+   "psg/3b/full": {"stems": ["psg_jstrong"], "seeds": [0, 1, 2], "step": 60, "reference_only": true},
+   "psg/3b/audited_only": {"stems": ["psg_jlabonly10xb"], "seeds": [0], "step": 60},
+   "psg/3b/substitution": {"stems": ["psg_jgrpsub10xb"], "seeds": [0, 1, 2], "step": 60},
+   "psg/3b/ipw": {"stems": ["psg_jgrpipw10xb"], "seeds": [0, 1, 2], "step": 60},
+   "psg/3b/care": {"stems": ["psg_jgrptabh10kl"], "seeds": [0, 1, 2], "step": 60},
+   "psg/7b/full": {"stems": ["psg7j_strong"], "seeds": [0, 1, 2], "step": 60},
+   "psg/7b/audited_only": {"stems": ["psg7j_labonly10xb"], "seeds": [0], "step": 60},
+   "psg/7b/substitution": {"stems": ["psg7j_grpsub10xb"], "seeds": [0, 1, 2], "step": 60},
+   "psg/7b/ipw": {"stems": ["psg7j_grpipw10xb"], "seeds": [0, 1, 2], "step": 60},
+   "psg/7b/care": {"stems": ["psg7j_grptabh10kl"], "seeds": [0, 1, 2], "step": 60},
+   "ade/3b/full": {"stems": ["adej_strong"], "seeds": [0], "step": 60},
+   "ade/3b/audited_only": {"stems": ["adej_labonly10xb"], "seeds": [0], "step": 60},
+   "ade/3b/substitution": {"stems": ["adej_grpsub10xb"], "seeds": [0, 1], "step": 60},
+   "ade/3b/ipw": {"stems": ["adej_grpipw10xb"], "seeds": [0], "step": 60},
+   "ade/3b/care": {"stems": ["adej_grptabh10kl"], "seeds": [0], "step": 60},
+   "ade/7b/full": {"stems": ["ade7j_strong"], "seeds": [0], "step": 60},
+   "ade/7b/audited_only": {"stems": ["ade7j_labonly10xb"], "seeds": [0], "step": 60},
+   "ade/7b/substitution": {"stems": ["ade7j_grpsub10xb"], "seeds": [0], "step": 60},
+   "ade/7b/ipw": {"stems": ["ade7j_grpipw10xb"], "seeds": [0], "step": 60},
+   "ade/7b/care": {"stems": ["ade7j_grptabh10kl"], "seeds": [0], "step": 60},
+   "grefcoco/3b/full": {"stems": ["gc3j_strong"], "seeds": [0, 1, 2], "step": 60, "note": "run family inferred; the other candidate is gts3j_s0, gts3j_s1, gts3j_s2 (docs/PROVENANCE.md section 5)"},
+   "grefcoco/3b/audited_only": {"stems": ["gto3j"], "seeds": [0, 1, 2], "step": 60},
+   "grefcoco/3b/substitution": {"stems": ["gc3j_grpsub10"], "seeds": [0, 1, 2], "step": 60},
+   "grefcoco/3b/ipw": {"stems": ["gc3j_grpipw10"], "seeds": [0, 1, 2], "step": 60},
+   "grefcoco/3b/care": {"stems": ["gtk3j_kl1"], "seeds": [0, 1, 2], "step": 60},
+   "grefcoco/7b/full": {"stems": ["gc7j_strong"], "seeds": [0, 1, 2], "step": 60, "note": "run family inferred; the other candidate is gts7j_s0, gts7j_s1, gts7j_s2 (docs/PROVENANCE.md section 5)"},
+   "grefcoco/7b/audited_only": {"stems": ["gto7j"], "seeds": [0, 1, 2], "step": 60},
+   "grefcoco/7b/substitution": {"stems": ["gc7j_grpsub10"], "seeds": [0, 1, 2], "step": 60},
+   "grefcoco/7b/ipw": {"stems": ["gc7j_grpipw10"], "seeds": [0, 1, 2], "step": 60},
+   "grefcoco/7b/care": {"stems": ["gtk7j_kl1"], "seeds": [0, 1, 2], "step": 60}
+  },
+  "table1": {
+   "psg/cheap": {"stems": ["psg_weak"], "seeds": [0, 1, 2], "step": "last"},
+   "psg/substitution": {"stems": ["psg_grpsub10"], "seeds": [0, 1, 2], "step": "last"},
+   "psg/ipw": {"stems": ["psg_grpipw10xb"], "seeds": [0, 1, 2], "step": "last"},
+   "psg/care": {"stems": ["psg_grptabh10kl"], "seeds": [0, 1, 2], "step": "last"},
+   "psg/full": {"stems": ["psg_strong"], "seeds": [0, 1, 2], "step": "last"},
+   "ade/cheap": {"stems": ["ade_weak"], "seeds": [0, 1, 2], "step": "last"},
+   "ade/substitution": {"stems": ["ade_grpsub10"], "seeds": [0, 1, 2], "step": "last"},
+   "ade/ipw": {"stems": ["ade_grpipw10xb"], "seeds": [0, 1, 2], "step": "last"},
+   "ade/care": {"stems": ["ade_grptabh10kl"], "seeds": [0, 1, 2], "step": "last"},
+   "ade/full": {"stems": ["ade_strong"], "seeds": [0, 1, 2], "step": "last"},
+   "grefcoco/cheap": {"stems": ["gc3_weak"], "seeds": [0, 1, 2], "step": "last"},
+   "grefcoco/substitution": {"stems": ["gc3_grpsub10"], "seeds": [0, 1, 2], "step": "last"},
+   "grefcoco/ipw": {"stems": ["gc3_grpipw10"], "seeds": [0, 1, 2], "step": "last"},
+   "grefcoco/care": {"stems": ["gtk3_kl1"], "seeds": [0, 1, 2], "step": "last"},
+   "grefcoco/full": {"stems": ["gc3_strong"], "seeds": [0, 1, 2], "step": "last"}
+  },
+  "fig4": {
+   "psg/3b": {"full": "psg_jstrong_s0", "care": "psg_jgrptabh10kl_s0"},
+   "psg/7b": {"full": "psg7j_strong_s0", "care": "psg7j_grptabh10kl_s0"},
+   "ade/3b": {"full": "adej_strong_s0", "care": "adej_grptabh10kl_s0"},
+   "ade/7b": {"full": "ade7j_strong_s0", "care": "ade7j_grptabh10kl_s0"},
+   "grefcoco/3b": {"full": "gts3j_s0", "care": "gtk3j_kl1_s0"},
+   "grefcoco/7b": {"full": "gts7j_s0", "care": "gtk7j_kl1_s0"}
+  },
+  "fig1": {
+   "psg": {"cheap": "psg_weak_s0", "care": "psg_grptabh10kl_s0", "step": 60}
+  },
+  "fig3": {
+   "psg": {"cheap": "psg_weakxb_s0", "care": "psg_grptabh10kl_s0", "step": 60},
+   "ade": {"cheap": "ade_weak_s0", "care": "ade_grptabh10kl_s0", "step": 120},
+   "grefcoco": {"cheap": "gc3_weak_s0", "care": "gtk3_kl1_s0", "step": 60}
+  },
+  "supp_s2": {
+   "psg": {"stems": ["psg_grptabh10kl"], "seeds": [0, 1, 2]},
+   "ade": {"stems": ["ade_grptabh10kl"], "seeds": [0, 1, 2]},
+   "grefcoco": {"stems": ["gtk3_kl1"], "seeds": [0, 1, 2]}
+  },
+  "supp_s3": {
+   "psg/cheap": {"stems": ["psg_weakxb"], "seeds": [0, 1, 2], "step": 60},
+   "psg/substitution": {"stems": ["psg_grpsub10xb"], "seeds": [0, 1, 2], "step": 60},
+   "psg/ipw": {"stems": ["psg_grpipw10xb"], "seeds": [0, 1, 2], "step": 60},
+   "psg/care": {"stems": ["psg_grptabh10kl"], "seeds": [0, 1, 2], "step": 60},
+   "psg/full": {"stems": ["psg_strongxb"], "seeds": [0, 1, 2], "step": 60},
+   "psg/audited_only": {"stems": ["psg_labonly10xb"], "seeds": [0, 1, 2], "step": 60},
+   "ade/cheap": {"stems": ["ade_weak"], "seeds": [0, 1, 2], "step": 60},
+   "ade/substitution": {"stems": ["ade_grpsub10"], "seeds": [0, 1, 2], "step": 60},
+   "ade/ipw": {"stems": ["ade_grpipw10xb"], "seeds": [0, 1, 2], "step": 60},
+   "ade/care": {"stems": ["ade_grptabh10kl"], "seeds": [0, 1, 2], "step": 60},
+   "ade/full": {"stems": ["ade_strong"], "seeds": [0, 1, 2], "step": 60},
+   "ade/audited_only": {"stems": ["ade_labonly10xb"], "seeds": [0, 1, 2], "step": 60},
+   "grefcoco/cheap": {"stems": ["gc3_weak"], "seeds": [0, 1, 2], "step": 60},
+   "grefcoco/substitution": {"stems": ["gc3_grpsub10"], "seeds": [0, 1, 2], "step": 60},
+   "grefcoco/ipw": {"stems": ["gc3_grpipw10"], "seeds": [0, 1, 2], "step": 60},
+   "grefcoco/care": {"stems": ["gtk3_kl1"], "seeds": [0, 1, 2], "step": 60},
+   "grefcoco/full": {"stems": ["gc3_strong"], "seeds": [0, 1, 2], "step": 60},
+   "grefcoco/audited_only": {"stems": ["gto3"], "seeds": [0, 1, 2], "step": 60}
+  }
+ }
+}

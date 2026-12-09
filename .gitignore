@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
+
+# Created at run time (see care_paths.py)
+/data/
+/runs/
+/logs/
+/figures/out/
+/results/out/
+
+# Checkpoints and weights. Only small text logs are kept in results/.
+**/ckpt/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.parquet
+
+# Caches and tool output
+.hf_cache/
+*.lock
+!uv.lock
+torchinductor_*/
+wandb/

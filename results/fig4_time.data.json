@@ -1,0 +1,178 @@
+{
+  "steps": 60,
+  "unit": "wall-clock hours for 60 training steps, evaluation not counted",
+  "rows": [
+    {
+      "size": "3B",
+      "dataset": "PSG",
+      "rule": "Full",
+      "source": "total as reported in the paper, split by measured component shares",
+      "hours": {
+        "generation": 0.2714345114345114,
+        "cheap check": 0.037255717255717254,
+        "strong score": 0.8588773388773389,
+        "gradient step": 0.3838669438669439,
+        "other": 0.04856548856548856
+      }
+    },
+    {
+      "size": "3B",
+      "dataset": "PSG",
+      "rule": "CARE",
+      "source": "total as reported in the paper, split by measured component shares",
+      "hours": {
+        "generation": 0.3231065728282685,
+        "cheap check": 0.04726292953604991,
+        "strong score": 0.0670274273420344,
+        "gradient step": 0.5998095421120515,
+        "other": 0.0627935281815959
+      }
+    },
+    {
+      "size": "3B",
+      "dataset": "ADE20K",
+      "rule": "Full",
+      "source": "adej_strong_s0",
+      "hours": {
+        "generation": 0.3351180679930581,
+        "cheap check": 0.0532546409069457,
+        "strong score": 1.5811171591281892,
+        "gradient step": 0.8804557689139618,
+        "other": 0.026469971516893974
+      }
+    },
+    {
+      "size": "3B",
+      "dataset": "ADE20K",
+      "rule": "CARE",
+      "source": "adej_grptabh10kl_s0",
+      "hours": {
+        "generation": 0.3398738932609558,
+        "cheap check": 0.05132009740246253,
+        "strong score": 0.22299821032418146,
+        "gradient step": 1.1410399503328112,
+        "other": 0.024977235226995416
+      }
+    },
+    {
+      "size": "7B",
+      "dataset": "PSG",
+      "rule": "Full",
+      "source": "psg7j_strong_s1, psg7j_strong_s2",
+      "hours": {
+        "generation": 0.3547026072939237,
+        "cheap check": 0.07183187758110259,
+        "strong score": 0.7911844198240174,
+        "gradient step": 0.7568405262777945,
+        "other": 0.03523496650974266
+      }
+    },
+    {
+      "size": "7B",
+      "dataset": "PSG",
+      "rule": "CARE",
+      "source": "psg7j_grptabh10kl_s1, psg7j_grptabh10kl_s2",
+      "hours": {
+        "generation": 0.3602515308393373,
+        "cheap check": 0.07154156085879852,
+        "strong score": 0.11251509914795559,
+        "gradient step": 0.9201640035649244,
+        "other": 0.03387616843217983
+      }
+    },
+    {
+      "size": "7B",
+      "dataset": "ADE20K",
+      "rule": "Full",
+      "source": "ade7j_strong_s0",
+      "hours": {
+        "generation": 0.5300218525197771,
+        "cheap check": 0.04709816630981448,
+        "strong score": 1.4076661083433364,
+        "gradient step": 1.1055053355146405,
+        "other": 0.03387964505495297
+      }
+    },
+    {
+      "size": "7B",
+      "dataset": "ADE20K",
+      "rule": "CARE",
+      "source": "ade7j_grptabh10kl_s0",
+      "hours": {
+        "generation": 0.5348640590243868,
+        "cheap check": 0.04527546475486209,
+        "strong score": 0.3014944434165955,
+        "gradient step": 1.3080380221601162,
+        "other": 0.03336828787345439
+      }
+    },
+    {
+      "size": "3B",
+      "dataset": "gRefCOCO",
+      "rule": "Full",
+      "source": "gts3j_s0",
+      "check": {
+        "t_grad_total": 15.868166573842366,
+        "judge_calls": 124.95
+      },
+      "hours": {
+        "generation": 0.12822467320495182,
+        "cheap check": 0.06062210175726149,
+        "strong score": 0.8992398493819767,
+        "gradient step": 0.26476757769256615,
+        "other": 0.012821913780737505
+      }
+    },
+    {
+      "size": "3B",
+      "dataset": "gRefCOCO",
+      "rule": "CARE",
+      "source": "gtk3j_kl1_s0",
+      "check": {
+        "t_grad_total": 25.02763861020406,
+        "judge_calls": 12.533333333333333
+      },
+      "hours": {
+        "generation": 0.12399248831801944,
+        "cheap check": 0.06917963080936008,
+        "strong score": 0.1106776381863488,
+        "gradient step": 0.41748073906120325,
+        "other": 0.012513152124981086
+      }
+    },
+    {
+      "size": "7B",
+      "dataset": "gRefCOCO",
+      "rule": "Full",
+      "source": "gts7j_s0",
+      "check": {
+        "t_grad_total": 21.773189993699393,
+        "judge_calls": 125.28333333333333
+      },
+      "hours": {
+        "generation": 0.10679033319155375,
+        "cheap check": 0.06207818554507361,
+        "strong score": 1.1012567292319404,
+        "gradient step": 0.3632463264240222,
+        "other": 0.2063012984951274
+      }
+    },
+    {
+      "size": "7B",
+      "dataset": "gRefCOCO",
+      "rule": "CARE",
+      "source": "gtk7j_kl1_s0",
+      "check": {
+        "t_grad_total": 29.347639870643615,
+        "judge_calls": 12.916666666666666
+      },
+      "hours": {
+        "generation": 0.11414014458656312,
+        "cheap check": 0.06144846677780151,
+        "strong score": 0.1666586614317364,
+        "gradient step": 0.4895293391762404,
+        "other": 0.10511079956906745
+      }
+    }
+  ]
+}

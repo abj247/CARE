@@ -1,0 +1,21 @@
+# Tested with Python 3.11, CUDA 12.8 wheels, NVIDIA driver 550.
+# Plain pip install of everything (training, judge server, analysis, tests): pip install -r requirements.txt
+# The same pins as pyproject.toml (uv). The full tested environment is in requirements-lock.txt.
+# Only these direct dependencies are pinned here. Packages they pull in are chosen by pip. For the exact
+# environment use uv (uv.lock), or add the lock file as a constraint: pip install -r requirements.txt -c requirements-lock.txt
+# CPU checks only (tests, tables and figures from the shipped logs): requirements-cpu.txt
+vllm==0.11.0
+torch==2.8.0
+transformers==4.57.1
+peft==0.17.1
+accelerate==1.15.0
+qwen-vl-utils==0.0.14
+huggingface_hub==0.36.2
+safetensors==0.8.0
+scikit-learn==1.9.1
+openai==3.19.2
+numpy==2.2.6
+scipy==1.17.1
+matplotlib==3.11.2
+pillow==12.3.0
+pytest==9.1.1

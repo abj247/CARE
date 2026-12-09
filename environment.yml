@@ -1,0 +1,12 @@
+# Conda alternative to the uv install. The Python packages come from requirements.txt (same pins).
+# requirements.txt pins the direct dependencies. Only uv (uv.lock) pins every package.
+#   conda env create -f environment.yml
+#   conda activate care
+name: care
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -r requirements.txt

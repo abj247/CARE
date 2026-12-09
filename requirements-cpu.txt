@@ -1,0 +1,10 @@
+# CPU checks only: the tests, and the tables and figures rebuilt from the shipped logs. No torch, no vLLM.
+#   pip install -r requirements-cpu.txt
+# For any platform with Python 3.11 (Linux, macOS, Windows). The same pins as the base and `dev` sets of
+# pyproject.toml. Training needs requirements.txt or `uv sync --extra train` on Linux x86_64.
+numpy==2.2.6
+scipy==1.17.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+pillow==12.3.0
+pytest==9.1.1

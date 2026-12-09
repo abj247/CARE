@@ -1,0 +1,40 @@
+{"image": "val2017/000000129492.jpg", "text": "```json\n[\n  {\n    \"category\": \"remote\",\n    \"bbox_2d\": [374, 371, 412, 401]\n  }\n]\n```"}
+{"image": "val2017/000000019221.jpg", "text": "```json\n[\n  {\n    \"category\": \"broccoli\",\n    \"bbox_2d\": [91, 120, 451, 467]\n  }\n]\n```"}
+{"image": "val2017/000000133418.jpg", "text": "```json\n[\n  {\n    \"category\": \"tennis racket\",\n    \"bbox_2d\": [390, 262, 644, 415]\n  }\n]\n```"}
+{"image": "val2017/000000325838.jpg", "text": "```json\n[\n  {\n    \"category\": \"laptop\",\n    \"bbox_2d\": [42, 219, 233, 452]\n  },\n  {\n    \"category\": \"laptop\",\n    \"bbox_2d\": [378, 195, 570, 330]\n  }\n]\n```"}
+{"image": "val2017/000000369751.jpg", "text": "```json\n[\n  {\n    \"category\": \"stop sign\",\n    \"bbox_2d\": [254, 68, 316, 138]\n  }\n]\n```"}
+{"image": "val2017/000000095843.jpg", "text": "```json\n[\n  {\n    \"category\": \"bus\",\n    \"bbox_2d\": [128, 62, 572, 392]\n  }\n]\n```"}
+{"image": "val2017/000000389316.jpg", "text": "```json\n[\n  {\n    \"category\": \"elephant\",\n    \"bbox_2d\": [94, 85, 214, 341]\n  },\n  {\n    \"category\": \"elephant\",\n    \"bbox_2d\": [223, 68, 534, 301]\n  }\n]\n```"}
+{"image": "val2017/000000496409.jpg", "text": "```json\n[\n  {\n    \"category\": \"skis\",\n    \"bbox_2d\": [304, 158, 332, 175]\n  }\n]\n```"}
+{"image": "val2017/000000189310.jpg", "text": "```json\n[\n  {\n    \"category\": \"chair\",\n    \"bbox_2d\": [192, 347, 302, 464]\n  }\n]\n```"}
+{"image": "val2017/000000548267.jpg", "text": "```json\n[\n  {\n    \"category\": \"sheep\",\n    \"bbox_2d\": [129, 400, 627, 476]\n  }\n]\n```"}
+{"image": "val2017/000000515077.jpg", "text": "```json\n[\n  {\n    \"category\": \"couch\",\n    \"bbox_2d\": [188, 337, 522, 470]\n  }\n]\n```"}
+{"image": "val2017/000000070774.jpg", "text": "```json\n[\n  {\n    \"category\": \"motorcycle\",\n    \"bbox_2d\": [82, 133, 432, 394]\n  }\n]\n```"}
+{"image": "val2017/000000560011.jpg", "text": "```json\n[\n  {\n    \"category\": \"mouse\",\n    \"bbox_2d\": [31, 287, 336, 401]\n  }\n]\n```"}
+{"image": "val2017/000000308793.jpg", "text": "```json\n[\n  {\n    \"category\": \"skis\",\n    \"bbox_2d\": [334, 0, 440, 100]\n  }\n]\n```"}
+{"image": "val2017/000000258911.jpg", "text": "```json\n[\n  {\n    \"category\": \"cow\",\n    \"bbox_2d\": [0, 144, 484, 415]\n  }\n]\n```"}
+{"image": "val2017/000000133631.jpg", "text": "```json\n[\n  {\n    \"category\": \"elephant\",\n    \"bbox_2d\": [84, 53, 420, 619]\n  }\n]\n```"}
+{"image": "val2017/000000107087.jpg", "text": "```json\n[\n  {\n    \"category\": \"cat\",\n    \"bbox_2d\": [52, 78, 260, 405]\n  }\n]\n```"}
+{"image": "val2017/000000464089.jpg", "text": "```json\n[\n  {\n    \"category\": \"baseball bat\",\n    \"bbox_2d\": [348, 78, 382, 162]\n  },\n  {\n    \"category\": \"baseball glove\",\n    \"bbox_2d\": [261, 316, 309, 384]\n  }\n]\n```"}
+{"image": "val2017/000000534601.jpg", "text": "```json\n[\n  {\n    \"category\": \"teddy bear\",\n    \"bbox_2d\": [90, 1, 386, 332]\n  }\n]\n```"}
+{"image": "val2017/000000193245.jpg", "text": "```json\n[\n  {\n    \"category\": \"kite\",\n    \"bbox_2d\": [74, 1, 499, 184]\n  }\n]\n```"}
+{"image": "val2017/000000340451.jpg", "text": "```json\n[\n  {\n    \"category\": \"bench\",\n    \"bbox_2d\": [45, 162, 574, 366]\n  }\n]\n```"}
+{"image": "val2017/000000196759.jpg", "text": "```json\n[\n  {\n    \"category\": \"truck\",\n    \"bbox_2d\": [38, 156, 614, 420]\n  }\n]\n```"}
+{"image": "val2017/000000295231.jpg", "text": "```json\n[\n  {\n    \"category\": \"sheep\",\n    \"bbox_2d\": [0, 165, 366, 635]\n  }\n]\n```"}
+{"image": "val2017/000000089880.jpg", "text": "```json\n[\n  {\n    \"category\": \"dog\",\n    \"bbox_2d\": [147, 15, 295, 184]\n  },\n  {\n    \"category\": \"dog\",\n    \"bbox_2d\": [257, 42, 424, 195]\n  }\n]\n```"}
+{"image": "val2017/000000121153.jpg", "text": "```json\n[\n  {\n    \"category\": \"stop sign\",\n    \"bbox_2d\": [75, 430, 139, 476]\n  }\n]\n```"}
+{"image": "val2017/000000184338.jpg", "text": "```json\n[\n  {\n    \"category\": \"truck\",\n    \"bbox_2d\": [19, 11, 551, 415]\n  }\n]\n```"}
+{"image": "val2017/000000417249.jpg", "text": "```json\n[\n  {\n    \"category\": \"suitcase\",\n    \"bbox_2d\": [159, 397, 231, 501]\n  }\n]\n```"}
+{"image": "val2017/000000147518.jpg", "text": "```json\n[\n  {\n    \"category\": \"toilet\",\n    \"bbox_2d\": [114, 321, 310, 626]\n  }\n]\n```"}
+{"image": "val2017/000000261061.jpg", "text": "```json\n[\n  {\n    \"category\": \"frisbee\",\n    \"bbox_2d\": [80, 260, 142, 276]\n  }\n]\n```"}
+{"image": "val2017/000000460927.jpg", "text": "```json\n[\n  {\n    \"category\": \"bear\",\n    \"bbox_2d\": [110, 67, 481, 300]\n  }\n]\n```"}
+{"image": "val2017/000000558558.jpg", "text": "```json\n[\n  {\n    \"category\": \"traffic light\",\n    \"bbox_2d\": [84, 179, 110, 207]\n  },\n  {\n    \"category\": \"traffic light\",\n    \"bbox_2d\": [201, 180, 224, 210]\n  },\n  {\n    \"category\": \"traffic light\",\n    \"bbox_2d\": [260, 182, 284, 212]\n  },\n  {\n    \"category\": \"traffic light\",\n    \"bbox_2d\": [336, 188, 359, 218]\n  }\n]\n```"}
+{"image": "val2017/000000300341.jpg", "text": "```json\n[\n  {\n    \"category\": \"remote\",\n    \"bbox_2d\": [10, 75, 168, 142]\n  },\n  {\n    \"category\": \"remote\",\n    \"bbox_2d\": [424, 157, 474, 220]\n  }\n]\n```"}
+{"image": "val2017/000000272136.jpg", "text": "```json\n[\n  {\n    \"category\": \"airplane\",\n    \"bbox_2d\": [92, 56, 644, 415]\n  }\n]\n```"}
+{"image": "val2017/000000532901.jpg", "text": "```json\n[\n  {\n    \"category\": \"bed\",\n    \"bbox_2d\": [82, 167, 510, 360]\n  }\n]\n```"}
+{"image": "val2017/000000223188.jpg", "text": "```json\n[\n  {\n    \"category\": \"elephant\",\n    \"bbox_2d\": [0, 127, 420, 644]\n  }\n]\n```"}
+{"image": "val2017/000000389532.jpg", "text": "```json\n[\n  {\n    \"category\": \"bird\",\n    \"bbox_2d\": [35, 270, 69, 308]\n  },\n  {\n    \"category\": \"bird\",\n    \"bbox_2d\": [79, 56, 112, 87]\n  }\n]\n```"}
+{"image": "val2017/000000125405.jpg", "text": "```json\n[\n  {\n    \"category\": \"dog\",\n    \"bbox_2d\": [224, 112, 386, 398]\n  },\n  {\n    \"category\": \"dog\",\n    \"bbox_2d\": [451, 6, 581, 167]\n  }\n]\n```"}
+{"image": "val2017/000000015338.jpg", "text": "```json\n[\n  {\n    \"category\": \"bus\",\n    \"bbox_2d\": [265, 198, 348, 250]\n  },\n  {\n    \"category\": \"bus\",\n    \"bbox_2d\": [446, 167, 527, 275]\n  }\n]\n```"}
+{"image": "val2017/000000372577.jpg", "text": "```json\n[\n  {\n    \"category\": \"tennis racket\",\n    \"bbox_2d\": [220, 287, 341, 334]\n  }\n]\n```"}
+{"image": "val2017/000000032941.jpg", "text": "```json\n[\n  {\n    \"category\": \"traffic light\",\n    \"bbox_2d\": [201, 125, 212, 158]\n  }\n]\n```"}

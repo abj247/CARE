@@ -1,0 +1,159 @@
+{
+ "about": "Flag blocks of every experiment. scripts/launch.py builds a trainer command as: model and memory block, common flags of the dataset family, the known-score rules (object listing only), the method block, the judge flags. Under --protocol uniform that is the whole command. Under --protocol as_run (the default) the per-run record of configs/paper_runs.json is laid on top, so the command equals the flags the paper's run was made with. A value of \"kappa\" stands for the KL cap of the dataset and model size (see the key kappa).",
+ "common": {
+  "listing": {
+   "about": "Object listing on PSG and ADE20K.",
+   "trainer": {"3b": "rl/train.py", "7b": "rl/train.py"},
+   "flags": {"steps": 60, "eval_every": 20, "n_eval": 300, "prompts_per_step": 16, "group": 8, "lr": 2e-05,
+             "lora_r": 64, "max_tokens": 768, "k": 5, "owl_thr": 0.2, "cheap_mode": "listed", "adv": "rloo",
+             "sleep": 1, "eval_t1": 0},
+   "flag_order": ["model", "gpu_util", "mb", "kv_cache_gb", "offload", "task", "steps", "eval_every", "n_eval",
+                  "prompts_per_step", "group", "lr", "lora_r", "max_tokens", "k", "owl_thr", "cheap_mode", "adv",
+                  "sleep", "seed", "eval_t1", "exact_invalid", "nobox_exact", "rep_feats", "reward", "audit_p",
+                  "select", "adaptive_rule", "labeled_only", "table_halflife", "kl_cap", "kl_sample",
+                  "kl_halvings", "strong_src", "judge_url", "judge_model", "judge_threads"]
+  },
+  "grounding": {
+   "about": "Phrase grounding on gRefCOCO. The 7B runs go through the wrapper that keeps the policy in CPU memory outside the gradient step.",
+   "trainer": {"3b": "rl_grefcoco/train.py", "7b": "rl_grefcoco/train_offload.py"},
+   "flags": {"steps": 60, "eval_every": 20, "n_eval": 300, "sleep": 1, "nobox_rule": 1, "eval_t1": 0},
+   "flag_order": ["model", "gpu_util", "mb", "task", "steps", "eval_every", "n_eval", "sleep", "nobox_rule",
+                  "eval_t1", "seed", "reward", "rep_feats", "select", "adaptive_rule", "table_halflife",
+                  "labeled_only", "audit_p", "strong_src", "train_frac", "kl_every", "kl_cap", "judge_url"]
+  }
+ },
+ "datasets": {
+  "psg": {"family": "listing", "task": "psg", "title": "PSG"},
+  "ade": {"family": "listing", "task": "ade", "title": "ADE20K"},
+  "grefcoco": {"family": "grounding", "task": "grefcoco", "title": "gRefCOCO"}
+ },
+ "models": {
+  "3b": {"model": "qwen25vl3b", "title": "Qwen2.5-VL-3B"},
+  "7b": {"model": "qwen25vl7b", "title": "Qwen2.5-VL-7B"}
+ },
+ "memory": {
+  "about": "Memory flags. They change speed and memory use, not the method. default names the profile used when a run has no record of its own.",
+  "default": {"listing": "a6000_48gb", "grounding": "a100_40gb"},
+  "listing": {
+   "a6000_48gb": {"3b": {"gpu_util": 0.25, "mb": 2, "kv_cache_gb": 5.0},
+                  "7b": {"gpu_util": 0.45, "mb": 2, "kv_cache_gb": 5.0}},
+   "shared": {"7b": {"gpu_util": 0.45, "mb": 1, "kv_cache_gb": 5.0, "offload": 1}}
+  },
+  "grounding": {
+   "a100_40gb": {"3b": {"gpu_util": 0.35, "mb": 4},
+                 "7b": {"gpu_util": 0.7, "mb": 4}}
+  }
+ },
+ "rules": {
+  "about": "The known-score rules of object listing: an answer that cannot be parsed, or that names an object without a box, gets its known score 0 and is not audited. On by default. A run record with rules false leaves them out. Phrase grounding has the same rule as --nobox_rule 1 in its common flags.",
+  "listing": {"exact_invalid": 1, "nobox_exact": 1, "rep_feats": 1}
+ },
+ "methods": {
+  "listing": {
+   "cheap": {
+    "labels": {"reward": "weak"}
+   },
+   "full": {
+    "labels": {"reward": "strong"},
+    "judge": {"reward": "audit_adaptive", "audit_p": 1.0, "select": "uniform", "adaptive_rule": "substitute",
+              "strong_src": "judge"}
+   },
+   "audited_only": {
+    "labels": {"reward": "audit_adaptive", "audit_p": 0.1, "select": "group", "adaptive_rule": "substitute",
+               "labeled_only": 1},
+    "judge": {"reward": "audit_adaptive", "audit_p": 0.1, "select": "group", "adaptive_rule": "substitute",
+              "labeled_only": 1, "strong_src": "judge"}
+   },
+   "substitution": {
+    "labels": {"reward": "audit_adaptive", "audit_p": 0.1, "select": "group", "adaptive_rule": "substitute"},
+    "judge": {"reward": "audit_adaptive", "audit_p": 0.1, "select": "group", "adaptive_rule": "substitute",
+              "strong_src": "judge"}
+   },
+   "ipw": {
+    "labels": {"reward": "audit_adaptive", "audit_p": 0.1, "select": "group", "adaptive_rule": "ipw"},
+    "judge": {"reward": "audit_adaptive", "audit_p": 0.1, "select": "group", "adaptive_rule": "ipw",
+              "strong_src": "judge"}
+   },
+   "care": {
+    "labels": {"reward": "audit_adaptive", "audit_p": 0.1, "select": "group", "adaptive_rule": "table",
+               "table_halflife": 10, "kl_cap": "kappa", "kl_sample": 32, "kl_halvings": 4},
+    "judge": {"reward": "audit_adaptive", "audit_p": 0.1, "select": "group", "adaptive_rule": "table",
+              "table_halflife": 10, "kl_cap": "kappa", "kl_sample": 32, "kl_halvings": 4, "strong_src": "judge"}
+   },
+   "kl_measure": {
+    "labels": {"reward": "audit_adaptive", "audit_p": 0.1, "select": "group", "adaptive_rule": "table",
+               "table_halflife": 10, "kl_cap": -1, "steps": 10, "eval_every": 10, "n_eval": 50}
+   }
+  },
+  "grounding": {
+   "untrained": {
+    "labels": {"reward": "weak", "steps": 0}
+   },
+   "cheap": {
+    "labels": {"reward": "weak"}
+   },
+   "full": {
+    "labels": {"reward": "strong"},
+    "judge": {"reward": "audit_adaptive", "rep_feats": 1, "select": "uniform", "adaptive_rule": "substitute",
+              "audit_p": 1.0, "strong_src": "judge"}
+   },
+   "audited_only": {
+    "labels": {"reward": "audit_adaptive", "rep_feats": 1, "select": "group", "adaptive_rule": "substitute",
+               "labeled_only": 1, "audit_p": 0.1, "strong_src": "labels", "kl_cap": 0},
+    "judge": {"reward": "audit_adaptive", "rep_feats": 1, "select": "group", "adaptive_rule": "substitute",
+              "labeled_only": 1, "audit_p": 0.1, "strong_src": "judge", "kl_cap": 0}
+   },
+   "substitution": {
+    "labels": {"reward": "audit_adaptive", "rep_feats": 1, "select": "group", "adaptive_rule": "substitute",
+               "audit_p": 0.1},
+    "judge": {"reward": "audit_adaptive", "rep_feats": 1, "select": "group", "adaptive_rule": "substitute",
+              "audit_p": 0.1, "strong_src": "judge"}
+   },
+   "ipw": {
+    "labels": {"reward": "audit_adaptive", "rep_feats": 1, "select": "group", "adaptive_rule": "ipw",
+               "audit_p": 0.1},
+    "judge": {"reward": "audit_adaptive", "rep_feats": 1, "select": "group", "adaptive_rule": "ipw",
+              "audit_p": 0.1, "strong_src": "judge"}
+   },
+   "care": {
+    "labels": {"reward": "audit_adaptive", "rep_feats": 1, "adaptive_rule": "table", "table_halflife": 10,
+               "audit_p": 0.1, "select": "group", "strong_src": "labels", "kl_every": 1, "kl_cap": "kappa"},
+    "judge": {"reward": "audit_adaptive", "rep_feats": 1, "adaptive_rule": "table", "table_halflife": 10,
+              "audit_p": 0.1, "select": "group", "strong_src": "judge", "kl_every": 1, "kl_cap": "kappa"}
+   },
+   "kl_measure": {
+    "labels": {"reward": "audit_adaptive", "rep_feats": 1, "adaptive_rule": "table", "table_halflife": 10,
+               "audit_p": 0.1, "select": "group", "steps": 20, "n_eval": 50, "kl_cap": -1, "kl_every": 1}
+   },
+   "full_subset": {
+    "judge": {"reward": "audit_adaptive", "rep_feats": 1, "select": "uniform", "adaptive_rule": "substitute",
+              "audit_p": 1.0, "strong_src": "judge", "train_frac": 0.1, "kl_cap": 0}
+   }
+  }
+ },
+ "method_titles": {
+  "untrained": "Untrained model",
+  "cheap": "Cheap checker only",
+  "full": "Strong score, every answer",
+  "audited_only": "Strong score, audited only",
+  "substitution": "Substitution",
+  "ipw": "IPW",
+  "care": "CARE",
+  "kl_measure": "KL cap measurement (no cap, the KL of each step is logged)",
+  "full_subset": "Strong score, every answer, on a fixed random 10% of the training images (Fig. 4 timing only)"
+ },
+ "judge": {
+  "about": "The strong checker of the judge runs: a 32B model served by scripts/serve_judge.sh. util is the share of GPU memory the server takes.",
+  "judge_model": "Qwen/Qwen2.5-VL-32B-Instruct-AWQ",
+  "judge_threads": 16,
+  "port": 8011,
+  "util": {"own_gpu": 0.9, "shared_48gb": 0.6},
+  "flags": {"listing": ["judge_url", "judge_model", "judge_threads"], "grounding": ["judge_url"]}
+ },
+ "kappa": "results/kl_caps.json",
+ "kl_measure": {
+  "about": "kappa is the median of kl_step in train.jsonl of the measurement run, over steps >= min_step.",
+  "listing": {"min_step": 2},
+  "grounding": {"min_step": 0}
+ }
+}
